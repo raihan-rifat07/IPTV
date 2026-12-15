@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: Streamverse
+    name: IPTV
     env: node
     region: oregon
     plan: free

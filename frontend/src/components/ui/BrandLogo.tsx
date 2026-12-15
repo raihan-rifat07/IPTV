@@ -1,11 +1,13 @@
 import React, { useRef, useState } from 'react';
 import { useBrandingStore } from '../../store/brandingStore';
+import { useThemeStore } from '../../store/themeStore';
 
 const MAX_SIZE = 1024 * 1024;
-const DEFAULT_LOGO = '/logo.svg';
 
 export default function BrandLogo() {
   const { logoDataUrl, siteName, setLogo, clearLogo } = useBrandingStore();
+  const { theme } = useThemeStore();
+  const DEFAULT_LOGO = theme === 'dark' ? '/logo-white.png' : '/logo.png';
   const inputRef = useRef<HTMLInputElement>(null);
   const [menuOpen, setMenuOpen] = useState(false);
   const src = logoDataUrl || DEFAULT_LOGO;
@@ -43,7 +45,7 @@ export default function BrandLogo() {
       >
         <img
           src={src}
-          alt={siteName || 'Streamverse'}
+          alt={siteName || 'IPTV'}
           width={30}
           height={30}
           draggable={false}
@@ -66,7 +68,7 @@ export default function BrandLogo() {
             lineHeight: 1,
           }}
         >
-          Streamverse
+          IPTV
         </span>
       </div>
 

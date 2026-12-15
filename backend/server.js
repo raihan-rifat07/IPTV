@@ -61,7 +61,7 @@ app.use((err, req, res, next) => {
 });
 
 app.listen(PORT, '0.0.0.0', () => {
-  console.log(`StreamVerse Backend running on port ${PORT} [${IS_PROD ? 'production' : 'development'}]`);
+  console.log(`IPTV Backend running on port ${PORT} [${IS_PROD ? 'production' : 'development'}]`);
 });
 
 const cacheCleanInterval = 2 * 60 * 60 * 1000;

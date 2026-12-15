@@ -102,7 +102,7 @@ async function fetchChannels(category = 'all') {
   try {
     const response = await axios.get(url, {
       timeout: 30000,
-      headers: { 'User-Agent': 'Streamverse/1.0' }
+      headers: { 'User-Agent': 'IPTV/1.0' }
     });
     channels = parseM3U(response.data).filter(ch => !blockedIds.has(ch.id));
   } catch (e) {
@@ -119,7 +119,7 @@ async function fetchChannels(category = 'all') {
   const enabledPlaylists = playlists.filter(pl => pl.enabled);
   const results = await Promise.allSettled(
     enabledPlaylists.map(pl =>
-      axios.get(pl.url, { timeout: 20000, headers: { 'User-Agent': 'Streamverse/1.0' } })
+      axios.get(pl.url, { timeout: 20000, headers: { 'User-Agent': 'IPTV/1.0' } })
     )
   );
   results.forEach((r, i) => {
@@ -180,7 +180,7 @@ async function fetchCountryChannels(countryCode) {
   try {
     const response = await axios.get(url, {
       timeout: 30000,
-      headers: { 'User-Agent': 'Streamverse/1.0' }
+      headers: { 'User-Agent': 'IPTV/1.0' }
     });
     const remote = parseM3U(response.data).filter(ch => !blockedIds.has(ch.id));
     channels = [...channels, ...remote];

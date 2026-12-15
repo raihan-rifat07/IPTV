@@ -13,10 +13,10 @@ export const useBrandingStore = create<BrandingState>()(
   persist(
     (set) => ({
       logoDataUrl: null,
-      siteName: 'StreamVerse',
+      siteName: 'IPTV',
       setLogo: (dataUrl) => set({ logoDataUrl: dataUrl }),
       clearLogo: () => set({ logoDataUrl: null }),
-      setSiteName: (name) => set({ siteName: name || 'StreamVerse' }),
+      setSiteName: (name) => set({ siteName: name || 'IPTV' }),
     }),
     { name: 'ptv-branding' }
   )

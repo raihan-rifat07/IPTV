@@ -4,7 +4,7 @@
 @tailwind components;
 @tailwind utilities;
 
-/* KuRuMi Live Tv shell, cloned into StreamVerse (see work/ku-ru-mi-re/REVERSE_ENGINEERING.md) */
+/* KuRuMi Live Tv shell, cloned into IPTV (see work/ku-ru-mi-re/REVERSE_ENGINEERING.md) */
 :root {
   --ios: cubic-bezier(.32, .72, 0, 1);
   --spring: cubic-bezier(.34, 1.45, .64, 1);
@@ -46,7 +46,7 @@ img { -webkit-user-drag: none; }
 ::-webkit-scrollbar-track { background: transparent; }
 ::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, .18); border-radius: 99px; }
 
-/* background: maroon radial glow over near-black (KuRuMi uses a bg photo; gradient keeps StreamVerse's own identity) */
+/* background: maroon radial glow over near-black (KuRuMi uses a bg photo; gradient keeps IPTV's own identity) */
 .bgimg {
   position: fixed; inset: 0; z-index: -2;
   background:

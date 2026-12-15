@@ -12,7 +12,7 @@ import { loadStaticChannels } from '../lib/staticChannels';
 import { FEATURED_CHANNELS } from '../data/channels';
 import { Channel } from '../types';
 
-/* KuRuMi Live Tv shell on StreamVerse data.
+/* KuRuMi Live Tv shell on IPTV data.
    Filters: all / BD / IN / PK / JP / cartoon / fav / cat:<genre>,
    home groups BD → IN → PK → JP → Cartoon, categories derived from data (count >= 3).
    List is curated: only BD/IN/PK/JP + all cartoon channels, every stream live-tested. */
@@ -33,7 +33,7 @@ const CAT_ICONS: Record<string, React.ReactNode> = {
 };
 
 const TITLES: Record<string, string> = {
-  all: 'StreamVerse', BD: 'Bangladesh', IN: 'India', PK: 'Pakistan', JP: 'Japan', cartoon: 'Cartoon', fav: 'Favorites',
+  all: 'IPTV', BD: 'Bangladesh', IN: 'India', PK: 'Pakistan', JP: 'Japan', cartoon: 'Cartoon', fav: 'Favorites',
 };
 
 const COUNTRY_LABEL: Record<string, string> = {
@@ -134,7 +134,7 @@ export default function IPTVViewer({ initialFilter = 'all' }: { initialFilter?: 
     : filtered.length > visible.length;
 
   /* Home shows each group capped per page (KuRuMi lists every channel in
-     each group, but StreamVerse has 1,500+ — 20 per group per page). */
+     each group, but IPTV has 1,500+ — 20 per group per page). */
   const homeGroups = isHome ? ([
     ['🇧🇩 Bangladesh', filtered.filter(c => c.country === 'BD')],
     ['🇮🇳 India', filtered.filter(c => c.country === 'IN')],
@@ -236,8 +236,8 @@ export default function IPTVViewer({ initialFilter = 'all' }: { initialFilter?: 
         <aside className={`panel${collapsed ? ' collapsed' : ''}`}>
           <div className="header">
             <div className="brand">
-              <div className="mark"><img src="/logo.svg" alt="" /></div>
-              <h1>StreamVerse</h1>
+              <div className="mark"><img src="/logo-white.png" alt="" /></div>
+              <h1>IPTV</h1>
             </div>
             <button
               className="toggle-btn"
@@ -288,7 +288,7 @@ export default function IPTVViewer({ initialFilter = 'all' }: { initialFilter?: 
 
           <button
             className="user"
-            onClick={() => notify('No account needed', 'Pick any channel — Streamverse needs no signup.', 'ok')}
+            onClick={() => notify('No account needed', 'Pick any channel — IPTV needs no signup.', 'ok')}
           >
             <div className="avatar"><User size={17} /></div>
             <div className="user-meta"><b>Guest</b><small>No signup — just watch</small></div>
@@ -383,7 +383,7 @@ export default function IPTVViewer({ initialFilter = 'all' }: { initialFilter?: 
             {isHome && !loading && (
               <div className="foot">
                 Only publicly available stream links are shown here.
-                <br />© {new Date().getFullYear()} StreamVerse
+                <br />© {new Date().getFullYear()} IPTV
               </div>
             )}
           </div>

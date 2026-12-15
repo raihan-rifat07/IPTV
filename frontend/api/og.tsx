@@ -24,9 +24,21 @@ const TILES = [
   { x: 90, y: 30, r: 14,  s: 96 },
 ];
 
-export default function handler() {
+export default async function handler() {
 
-  const channelCount = '15,000+';
+  const channelCount = '1,600+';
+
+  // TV logo (white on transparent) from the deployed site; text-only fallback.
+  let logoSrc: string | null = null;
+  try {
+    const res = await fetch('https://iptv-seven-olive.vercel.app/logo-white.png');
+    if (res.ok) {
+      const bytes = new Uint8Array(await res.arrayBuffer());
+      let binary = '';
+      for (let i = 0; i < bytes.length; i++) binary += String.fromCharCode(bytes[i]);
+      logoSrc = `data:image/png;base64,${btoa(binary)}`;
+    }
+  } catch { /* fall through to text-only */ }
 
   return new ImageResponse(
     (
@@ -78,13 +90,17 @@ export default function handler() {
         }}>
           <div style={{
             display: 'flex',
-            alignItems: 'baseline',
+            alignItems: 'center',
+            gap: 36,
             fontSize: 98,
             fontWeight: 800,
             letterSpacing: '-0.03em',
           }}>
-            <span style={{ color: '#ffffff' }}>Stream</span>
-            <span style={{ color: '#8a8a8a' }}>Verse</span>
+            {logoSrc && (
+              // @ts-ignore — @vercel/og accepts data-URI images
+              <img src={logoSrc} width={150} height={150} style={{ display: 'flex' }} />
+            )}
+            <span style={{ color: '#ffffff' }}>IPTV</span>
           </div>
 
           <div style={{
