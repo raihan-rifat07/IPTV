@@ -78,6 +78,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No channel changes detected."
           else
-            git commit -m "chore: sync channels and health status [skip ci]"
+            git commit -m "chore: sync channels and health status"
             git push
           fi
