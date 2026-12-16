@@ -8,7 +8,7 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-boishakhi-tv",
+    "id": "sv-bangla-vision",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -36,15 +36,11 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-matribhumi-tv",
+    "id": "sv-news-21-bangla-tv",
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-nan-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-ntv",
+    "id": "sv-nexus-tv",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -64,42 +60,6 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-7s-music",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-7x-music",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-9x-jalwa",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-9xm",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-aadinath-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-aaj-tak",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-abc-news",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-abn-andhra-jyoti",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-all-time-movies",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-anand-wari-tv",
     "reason": "failed 3+ consecutive checks"
   },
@@ -108,51 +68,7 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-anmol-cinema",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-anmol-cinema-2",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-apn",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-aradana-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-asianet-middle-east",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-asianet-movies",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-asianet-suvarna-news",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-assam-talks",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-astroscience",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-awakening-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-b4u-kadak",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-b4u-movies",
+    "id": "sv-b4u-bhojpuri-plus-geo-blocked",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -160,19 +76,7 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-bansal-news",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-bhagyam-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-bhagyam-tv-not-24-7",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-bhakti-play",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -180,19 +84,11 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-big-magic",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-brk-news",
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-bvg",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-calvary-tv",
+    "id": "sv-cc-net",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -200,71 +96,11 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-chardikla-time-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-chhaya-chitram-telugu",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-cine-jomjomat",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-colors",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-cvr-health",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-cvr-news",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-daily-post-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-dd-assam",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-dd-national-hd",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-dd-urdu",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-dd-uttar-pradesh",
+    "id": "sv-dd-girnar",
     "reason": "failed 3+ consecutive checks"
   },
   {
     "id": "sv-dharsan-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-dheeran-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-dnn",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-dy-365",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-epic-bhojpuri",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-epic-music",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -276,51 +112,7 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-etv-andhra-pradesh",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-etv-cinema-hd",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-etv-life",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-etv-plus-hd",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-etv-telangana",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-etv-telugu-hd",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-fashiontv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-fateh-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-first-india-news",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-food-food",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-gangaur-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-gem-tv",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -328,47 +120,7 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-goldmines-action",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-goldmines-bollywood",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-goldmines-movies",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-good-news-today",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-gujarat-first",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-gyandarshan-hd",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-harvest-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-harvest-tv-keralam",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-harvest-usa",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-hebron-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-hi-dost",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -380,7 +132,7 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-hindu-dharmam",
+    "id": "sv-hmtv",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -388,39 +140,11 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-hope-channel-india",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-hosanna-tv-hindi",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-hstv",
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-in-24-news",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-ind-24",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-india-news",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-india-news-punjab-himachal",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-india-today",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-india-tv",
+    "id": "sv-inews",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -428,99 +152,19 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-jinvani-channel",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-jonack-tv-not-24-7",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-joy-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-k-news-india",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-kabaddi-24x7",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-kairali-arabia",
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-kairali-news",
+    "id": "sv-kerala-today-tv",
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-kairali-tv",
+    "id": "sv-manoranjan-grand",
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-kairali-we",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-kalaignar-seithigal",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-kanak-news",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-kappa-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-kashish-news",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-kerala-vision",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-khushboo-bangla",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-khushboo-bangla-geo-blocked",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-kite-victers-kerala-not-24-7",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-lokshahi-news",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-m-nadu-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-madhimugam-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-mahaa-max",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-mahimai-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-malappuram-cable-vision",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-mangalmay-tv",
+    "id": "sv-manoranjan-tv",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -528,31 +172,7 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-mazhavil-manorama-hd",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-mbc-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-mei-alai-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-mh-one-movies",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-mh-one-shraddha",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-movie-punjab",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-movies-now-hd",
+    "id": "sv-mojo-tv",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -560,27 +180,7 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-namdhari-not-24-7",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-nanaksar-live",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-naxatra-news-hindi",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-ndtv-24x7",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-news18-india",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-news18-kannada",
+    "id": "sv-n-vision",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -588,75 +188,11 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-news18-odia",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-news-21",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-news-24",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-news-daily-24",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-news-hour",
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-news-india-24x7",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-news-leader",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-news-live",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-news-live-bangla",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-news-nation-81",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-news-only",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-newsx",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-newsx-world",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-nireekshana-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-nk-tv-24x7",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-nk-tv-bangla",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-oli-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-om-tv",
+    "id": "sv-non-stop-bharat",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -664,15 +200,7 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-pear-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-prameya-news7",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-prarthana-bhawan-tv",
+    "id": "sv-peppers-tv",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -680,11 +208,7 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-prime9-news",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-public-first",
+    "id": "sv-ptc-news-geo-blocked",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -692,23 +216,7 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-raj-musix-kannada",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-raj-musix-tamil",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-raj-news-kannada",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-raj-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-ramdhenu",
+    "id": "sv-raj-musix-telugu",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -716,27 +224,11 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-real-news-kerala-not-24-7",
+    "id": "sv-republic-business-geo-blocked",
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-republic-bharat",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-rt-india",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sach-bedhadak",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sada-tv-not-24-7",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sadvidya-tv",
+    "id": "sv-sadhna-plus-news",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -744,27 +236,7 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-sai-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sandesh-news",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-sangeet-bangla",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sangeet-bangla-geo-blocked",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sangeet-bhojpuri",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-santvani-channel",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -772,11 +244,7 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-sarv-dharm-sangam",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-shekinah-tv",
+    "id": "sv-sathiyam-tv",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -784,15 +252,11 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-sindh-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-siri-kannada",
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-sivan-temple-tv",
+    "id": "sv-siri-kannada-all-time",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -800,47 +264,11 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-sonar-bangla",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-soneri-cinema",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-sony-aath",
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-spondon",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-srk-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-star-jalsha-hd",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-star-sports-khel",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-steelbird-music-not-24-7",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-studio-yuva",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-stv-haryana-news",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-subin-tv",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -852,23 +280,7 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-surya-samachar",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-svbc-2",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-swadesh-news",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-t-news",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-tamil-janam",
+    "id": "sv-thanima",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -877,10 +289,6 @@
   },
   {
     "id": "sv-thanthi-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-thendral-tv",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -896,35 +304,7 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-travelxp-hd-geo-blocked",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-tv5-kannada",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-tv9-bharatvarsh",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-tv-100",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-tv-punjab-geo-blocked",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-up-now",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-utv-palakkad",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-valam-tv",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -932,55 +312,15 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-vanitha-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-vcv-not-24-7",
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-velicham-tv",
+    "id": "sv-vissa-tv",
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-vision",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-vision-beats",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-wah-punjabi",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-yupptv-veda",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-zainabia-channel",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-zb-cartoon",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-zb-cinema",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-zb-music",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-zee-24-ghanta",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-zee-action",
+    "id": "sv-zee-bangla-hd-geo-blocked",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1000,27 +340,11 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-zee-news",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-zee-south-flix",
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-zee-telugu-hd",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-zingabad",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-zodiak-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-zee-cinema-hd",
+    "id": "sv-me24-tamil",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1068,11 +392,11 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-avt-khyber",
+    "id": "sv-aurlife-hd",
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-bol-entertainment-hd",
+    "id": "sv-avt-khyber",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1080,19 +404,7 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-capital-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-cartoon-network",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-city-41",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-discover-pakistan",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1108,63 +420,11 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-god-stands-kids-club-tv-arabic",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-god-stands-kids-club-tv-chinese",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-god-stands-kids-club-tv-english",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-god-stands-kids-club-tv-urdu",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-god-stands-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-god-stands-tv-arabic",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-god-stands-tv-chinese",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-god-stands-tv-english",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-god-stands-tv-hindi",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-god-stands-tv-punjabi",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-god-stands-tv-tagalog",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-god-stands-tv-urdu",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-harpal-geo",
     "reason": "failed 3+ consecutive checks"
   },
   {
     "id": "sv-hum-news",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-hum-tv",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1184,27 +444,11 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-ktn-news",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-lahore-news-not-24-7",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-lahore-rang",
     "reason": "failed 3+ consecutive checks"
   },
   {
     "id": "sv-ltn-family",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-m-news",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-m-sports",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1228,10 +472,6 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-minimax",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-neo-news",
     "reason": "failed 3+ consecutive checks"
   },
@@ -1241,10 +481,6 @@
   },
   {
     "id": "sv-one-golf",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-paigham-television",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1312,10 +548,6 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-such-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-suno-news-hd",
     "reason": "failed 3+ consecutive checks"
   },
@@ -1344,7 +576,47 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-zindagi-tv-not-24-7",
+    "id": "sv-disney-xd-united-states",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ketchup-tv",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-kids-tv",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-logos-tv-kids-not-24-7",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ncm-educational-kids-channel",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nick-jr-poland-576i",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nicktoons-poland-576i",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-teennick-poland-576i",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-teletoon-hd-1080i",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-toongoggles",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-btv-uganda",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1352,15 +624,31 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-rtv-bn",
+    "id": "sv-btv-indonesia",
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-rtv-ze",
+    "id": "sv-sony-canal-novelas",
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-ntv",
+    "id": "sv-al-jazeera-documentary-geo-blocked",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-mrtv-farmer",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-drtv-international",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-mrtv",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-supertv",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1372,39 +660,11 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-ert-sports-3",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-ert-sports-4",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-ert-kids",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-feh-rv-rtv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-pannon-rtv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-dd-urdu",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-aaj-tak",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-india-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-republic-bharat",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-zee-news",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1412,19 +672,7 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-bejoy-kids",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-aristanis-supertv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-nhk",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-nhk-world-japan",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1432,27 +680,7 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-btv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-disney-channel-poland-hd",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-disney-xd-poland",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-nick-jr-poland-576i",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-nickelodeon-poland-576i",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-teletoon-hd-1080i",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1460,31 +688,7 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-rtv-2",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sntv-daljir",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-al-jazeera-documentary",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-al-jazeera",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-al-jazeera",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-ndtv-24x7",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-nhk-world-japan",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1500,47 +704,7 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-cgtv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-kids-pluto-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-cartoon-network-hd",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-disney-channel",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-gaki-no-tsukai-english-subs",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-jojg-dtv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-nhk-general-tv-jojg-dtv-1080i",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-nhk-world-japan",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-nhk-world-japan-hd",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-t-sports-live-01",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sananda-tv",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1549,6 +713,26 @@
   },
   {
     "id": "sv-t-sports-live-01-1",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-t-sports-3-3-3-3-3-3-3-3-3-3-3-3-3-3-3-3-3-3-3-3-3-3-3-3-",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-t-sports-hd-4-4-4-4-4-4-4-4-4-4-4-4-4-4-4-4-4-4-4-4-4-4-4",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-t-sports-hd-7-7-7-7-7-7-7-7-7-7-7-7-7-7-7-7-7-7-7-7-7-7-7",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-t-sports-hd-8-8-8-8-8-8-8-8-8-8-8-8-8-8-8-8-8-8-8-8-8-8-8",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-t-sports-10-10-10-10-10-10-10-10-10-10-10-10-10-10-10-10-",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1668,10 +852,6 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-btv-news",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-ekattor-tv",
     "reason": "failed 3+ consecutive checks"
   },
@@ -1740,15 +920,7 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-nicktoons",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-nickjr",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-discovery-family",
+    "id": "sv-disney-channel",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1772,15 +944,7 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-3abn-kids",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-sony-atth",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-nat-geo-tv",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1800,34 +964,6 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-babyfirst-spanish",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-abtv-bariloche",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-disney-channel-latin-america",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-disney-jr-latin-america-south",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sony-channel-argentina",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-tooncast",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-orf-kids",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-nick-jr-india",
     "reason": "failed 3+ consecutive checks"
   },
@@ -1840,43 +976,7 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-cartoon-network-latin-america-brazil",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-discovery-kids-latin-america-brazil-geo-blocked",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-ntv-brazil",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-cgntv-south-korea",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-fgtv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-abc-kgtv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-ntv-cambodia",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-crtv-cameroon",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-my-tv-channel-not-24-7",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-ntv",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1888,79 +988,7 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-logos-tv-kids-not-24-7",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-rtv-vida",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-zee-one",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-rtv-nuble",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-magic-kids",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-discovery-kids-latin-america-colombia",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-disney-channel-latin-america-center",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-disney-jr-latin-america",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-disney-jr-latin-america-north-hd",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-nickelodeon-junior",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-extrema-kids-tv-not-24-7",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-cartoon-network-cee-czech-republic",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-cartoonito-cee-czechia",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-disney-channel-czech-republic",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-hbo-czech-republic",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-nicktoons-czech-republic",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-spektrum-czech-republic",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-spektrum-home-czech-republic",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-al-jazeera-documentary-geo-blocked",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1972,67 +1000,7 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-spacetoon-arabic",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-global-tv-dominican-republic-not-24-7",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-siembra-tv-dominican-republic",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-telemax-dominican-republic-not-24-7",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-televida-dominican-republic-not-24-7",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-tvn-dominican-republic-not-24-7",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-tvs-dominican-republic-not-24-7",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-rtrtv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-rtv-canal-57",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-nmbtv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-nickelodeon-france",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-nicktoons-france",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sony-one-favoris",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sony-one-hits-action",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-aghapy-kids",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-baby-shark-tv",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -2044,35 +1012,11 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-forever-kids",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-kartoon-channel",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-lego-kids-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-nick-jr-east",
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-nick-jr-pluto-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-nick-music",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-ontv4u",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sony-canal-novelas",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -2088,47 +1032,7 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-animax-asia-india-geo-blocked",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-peace-tv-urdu",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-btv-indonesia",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-kids-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-ugtv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-cinemax-czech-republic",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-discovery-kids-latin-america",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-maxcine-kids",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-nickelodeon-global",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sony-channel-andes",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sony-movies-latin-america",
+    "id": "sv-hgtv-asia",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -2136,15 +1040,7 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-channel-24-israel",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-junior",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-ntv-ivory-coast-not-24-7",
+    "id": "sv-emantv",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -2152,39 +1048,7 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-disney-channel-latin-america-mexico",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-mrtv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-mrtv-entertainment",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-mrtv-farmer",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-mrtv-news",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-mrtv-nrc",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-rtv-westerwolde",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-atn-televisi-n-not-24-7",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-m-net-kids",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -2192,103 +1056,7 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-chikitoonz",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-disney-junior-poland",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-teennick-poland-576i",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-drtv-international",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-nicktoons-romania",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-baby-time",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-ntv-law",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-ntv-series",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-ntv-sledstviye-veli-geo-blocked",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-ntv-style",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-ntv-hit",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-rtv-pendimi",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-alalam-news-channel-syria",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-khozestantv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-btv-uganda",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-entrepreneurtv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-happykids",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-kartoon-channel",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-magellantv-now",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-nick-jr-united-states",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-nicktoons-united-states",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-nrbtv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-starz-kids-family",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-promartv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-on-kids",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -2312,10 +1080,6 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-tv-tokyo",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-tokyo-mx1",
     "reason": "failed 3+ consecutive checks"
   },
@@ -2332,10 +1096,6 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-ntv-hd-primehome",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-fuji-tv-hd-primehome",
     "reason": "failed 3+ consecutive checks"
   },
@@ -2349,10 +1109,6 @@
   },
   {
     "id": "sv-tokyo-mx1-hd-primehome",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-nhk-g-primehome",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -2380,10 +1136,6 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-nhk-g-osaka-primehome",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-nhk-bs",
     "reason": "failed 3+ consecutive checks"
   },
@@ -2397,14 +1149,6 @@
   },
   {
     "id": "sv-nhk-bs4k",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-animax",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-nhk-bs-primehome",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -2452,10 +1196,6 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-fuji-tv-next-primehome",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-music-japan-tv-primehome",
     "reason": "failed 3+ consecutive checks"
   },
@@ -2492,63 +1232,7 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-baby-einstein",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-filmrise-kids",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-kids",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-kidsflix",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-magellantv-wildest",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sony-one-action-hits",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sony-one-comedy-hits",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sony-one-comedy-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sony-one-faves",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sony-one-favoris",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sony-one-hits-acci-n",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sony-one-hits-action",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sony-one-hits-comedia",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sony-one-hits-com-die",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sony-one-series-comedia",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -2564,171 +1248,11 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-sony-one-thriller-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sony-one-xitos",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-the-kids-in-the-hall",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-toon-goggles-en-espa-ol",
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-mister-rogers-neighborhood",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-peppa-pig",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-el-reino-infantil",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-nickelodeon-pluto-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-90s-kids-tv-2",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-icarly-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-pok-mon",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-pok-mon-en-espa-ol",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-go-go-gadget",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-kids-movie-club",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-strawberry-shortcake-and-friends",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-pluto-tv-retro-toons",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-pluto-tv-kids",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-the-smurfs",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-pluto-tv-kids-classics",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-pluto-tv-junior",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-mattel-junior",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-rigtv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-max-ruby",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-pluto-tv-retro-kid",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-drake-josh",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-nickelodeon-teen",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-nickelodeon-toons",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-nickelodeon-classics",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sony-one-shark-tank-brasil",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-avatar-a-lenda-de-aang",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-hey-arnold",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sony-one-shark-tank-m-xico",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sony-one-escape-perfecto",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-avatar-la-leyenda-de-aang",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-pluto-tv-super-kids",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-les-schtroumpfs",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-charlotte-aux-fraises",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-pluto-tv-juniorklubben",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sony-one-comedy-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-looloo-kids",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sony-one-comedy-hits",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sony-one-action-hits",
+    "id": "sv-bizaartv",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -2740,87 +1264,7 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-sony-one-thriller-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sony-one-xitos",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sony-one-series-comedia",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sony-one-hits-comedia",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sony-one-hits-acci-n",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sony-one-hits-com-die",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sony-one-faves",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-india-tv-aap-ki-adalat",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-hooray-kids",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-hooray-rhymes",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-kiddo-matix",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-history-tv18-hindi",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-india-tv-yoga",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-ndtv-goodtimes",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-bejoy-kids",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-animax",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-peppa-pig-friends",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-johnny-test",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sensical-jr",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-all-babies-channel",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sensical-makers",
+    "id": "sv-dennis-and-gnasher",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -3016,6 +1460,14 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-one-sports",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-one-sports",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-sky-kids-uk",
     "reason": "failed 3+ consecutive checks"
   },
@@ -3052,10 +1504,6 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-ncm-educational-kids-channel",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-sgtv-seminole-county-fl",
     "reason": "failed 3+ consecutive checks"
   },
@@ -3069,10 +1517,6 @@
   },
   {
     "id": "sv-powerkids-kartoon-channel",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-ric",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -3120,10 +1564,6 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-ketchup-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-wonderland-kids-tv",
     "reason": "failed 3+ consecutive checks"
   },
@@ -3136,7 +1576,7 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-sensical-jr",
+    "id": "sv-al-jazeera-documentary",
     "reason": "failed 3+ consecutive checks"
   }
 ]
