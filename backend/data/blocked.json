@@ -72,10 +72,6 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-b4u-music",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-bhagyam-tv-not-24-7",
     "reason": "failed 3+ consecutive checks"
   },
@@ -140,10 +136,6 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-hstv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-inews",
     "reason": "failed 3+ consecutive checks"
   },
@@ -157,14 +149,6 @@
   },
   {
     "id": "sv-kerala-today-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-manoranjan-grand",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-manoranjan-tv",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -209,10 +193,6 @@
   },
   {
     "id": "sv-ptc-news-geo-blocked",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-q-tv-geo-blocked",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -261,14 +241,6 @@
   },
   {
     "id": "sv-soham-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sony-aath",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-steelbird-music-not-24-7",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -484,10 +456,6 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-paighan-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-pashto-1",
     "reason": "failed 3+ consecutive checks"
   },
@@ -588,10 +556,6 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-logos-tv-kids-not-24-7",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-ncm-educational-kids-channel",
     "reason": "failed 3+ consecutive checks"
   },
@@ -616,15 +580,75 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-btv-uganda",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-deportv",
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-btv-indonesia",
+    "id": "sv-eleven-sports-1",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-eleven-sports-2",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-eleven-sports-3",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-eleven-sports-4",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-espn-deportes-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fight-network",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fox-sports-2",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fox-sports",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-marquee-sports-network",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-mma-tv",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-n-sports",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-golf",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sport-tv",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sport-tv",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sportitalia",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sportitalia-solocalcio",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-willow",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -636,19 +660,19 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-mrtv-farmer",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-drtv-international",
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-mrtv",
+    "id": "sv-cbc-sport",
     "reason": "failed 3+ consecutive checks"
   },
   {
     "id": "sv-supertv",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sportska-televizija",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -668,6 +692,22 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-tvb-finance-sports-information-channel",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-duna-world-m4-sport",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sport1",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-eurosport1",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-cartoonito",
     "reason": "failed 3+ consecutive checks"
   },
@@ -680,6 +720,10 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-qazsport",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-nickelodeon-poland-576i",
     "reason": "failed 3+ consecutive checks"
   },
@@ -688,7 +732,39 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-esport3",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-abu-dhabi-sports-1",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-abu-dhabi-sports-2",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-dubai-sports-1",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-dubai-sports-2",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-dubai-sports-3",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sharjah-sports",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-al-jazeera-documentary",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sportitalia-live24",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -768,6 +844,10 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-bd-eurosport-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-bd-sony-ten-sports-1-hd",
     "reason": "failed 3+ consecutive checks"
   },
@@ -844,7 +924,51 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-unite8-sports-1",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-unite8-sports-2",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-willow-tv",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-a-sports",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-tsn-1",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-tsn-2",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-tsn-3",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-golf-channel",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nfl-network",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-bleav-football",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-bt-sports-2",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-tnt-sport-1",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -865,14 +989,6 @@
   },
   {
     "id": "sv-aljazeera",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-nhk-world",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-republic-tv-bharat",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1000,7 +1116,19 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-antenasport-not-24-7",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-aghapy-kids",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-bein-sports-usa",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-cbs-sports-network-usa",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1009,6 +1137,26 @@
   },
   {
     "id": "sv-disney-junior-east",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-espn-u",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-espnews",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-network",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fox-sports-en-espanol",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fubo-sports-network-geo-blocked",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1024,7 +1172,23 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-sportsman-channel",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sportsnet-new-york",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-teennick",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-women-s-sports-network",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fox-sports-premium",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1033,14 +1197,6 @@
   },
   {
     "id": "sv-hgtv-asia",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-wisehumantv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-emantv",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1060,7 +1216,163 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-fallback-channel",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ori2usacbssport",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ori2cdn-usnfl",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ori2usespn",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ori2usespn2",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ori2cdn-usuespn",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ori2usespnnews",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ori2usaespn-sec-network",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ori2usespndeportes",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ori22uktntsport1",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ori22uktntsport2",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ori22uktntsport3",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ori22uktntsport5",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ori23cdn-ukeurosport1",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ori22uktntsport4",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ori23cdn-ukeurosport2",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ori21ukskysportgolf",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ori21ukskysporttennis",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ori2-uksv2sky-sport-plus",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ori21ukskysportpremierleague",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ori2-sky-sport-mix",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ori21cdn-ukskysportracing",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ori23ukpremiersport1",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ori23ukpremiersport2",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-ori2ukracingtv",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ori2sky-sport-arena",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ori2ukskysportf1",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ori21cdn-ukskysportaction",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ori21ukskysportnews",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-uksky-sport-darts",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ori2usabeinsport-xtra",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ori2usabeinsport-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ori2usabeinsport-espanol",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ori2usabein-espanol-xtra",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ori2usafubosport",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ori2usatycsport",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ori2usamarquee-sport-network",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ori2cdn-usnbatv",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ori2desportdigital",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ori2ptsporttv-1",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1089,10 +1401,6 @@
   },
   {
     "id": "sv-nhk-g-hd-primehome",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-nhk-e-hd-primehome",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1152,6 +1460,22 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-jsport-1",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-jsport-2",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-jsport-3",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-jsport-4",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-bs-ntv-primehome",
     "reason": "failed 3+ consecutive checks"
   },
@@ -1160,7 +1484,15 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-nhk-bs4k-primehome",
+    "id": "sv-jsport-1-primehome",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-jsport-2-primehome",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-jsport-4-primehome",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1169,6 +1501,10 @@
   },
   {
     "id": "sv-disney-channel-primehome",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-gaora-sports",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1196,15 +1532,19 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-sport-live-plus",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-gaora-sports-primehome",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-music-japan-tv-primehome",
     "reason": "failed 3+ consecutive checks"
   },
   {
     "id": "sv-kids-staton-tv-primehome",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-cartoon-network-primehome",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1232,7 +1572,35 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-mlb-tv",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-tnt",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-espn-usa",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nfl-redzone",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-aym-sports-tv",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-breaking-sports-news",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-kids",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nfl-super-bowl-champions",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1252,6 +1620,38 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-laola1-fast",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-mlb-channel",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-milb",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-slvr",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-unbeaten-sports-channel",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ryz-sports-network",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-meateater",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nascar-channel",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-bizaartv",
     "reason": "failed 3+ consecutive checks"
   },
@@ -1264,11 +1664,79 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-dennis-and-gnasher",
+    "id": "sv-tennis-channel-deutschland",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-dazn-lite",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-bundesliga",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-motor1",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-drone-tv",
     "reason": "failed 3+ consecutive checks"
   },
   {
     "id": "sv-unleashed-by-dogtv",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-horizon-sports",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-trace-sportstar",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-drive-speed",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ftf-sports-for-the-fan",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-shooting-sports-life",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-channel-fight",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-surfing-plus",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-the-grappling-network",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-extreme",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-foosball-tv",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sports-first-stream-free-now",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-kozoom-the-billiard-channel",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-equus-tv",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1277,6 +1745,14 @@
   },
   {
     "id": "sv-cbs-4-news-kdbc-el-paso-tx",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-altitude-sports-denver-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-altitude-sports-denver-hd",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1289,6 +1765,22 @@
   },
   {
     "id": "sv-cartoon-network-usa-eastern-feed-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-cbs-sports-network-usa-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-cbs-sports-network-usa-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-chicago-sports-network-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-chicago-sports-network-hd",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1324,6 +1816,210 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-espn-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-espn-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-espn-deportes-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-espn-news-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-espn-news-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-espn-u-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-espn-u-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-espn2-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-espn2-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-indiana-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-indiana-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-network-detroit-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-network-detroit-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-network-florida-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-network-florida-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-network-great-lakes-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-network-great-lakes-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-network-north-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-network-north-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-network-ohio-cleveland-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-network-ohio-cleveland-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-network-oklahoma-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-network-oklahoma-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-network-san-diego-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-network-san-diego-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-network-socal-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-network-socal-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-network-south-carolinas-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-network-south-carolinas-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-network-south-tennessee-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-network-south-tennessee-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-network-west-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-network-west-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-network-wisconsin-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-network-wisconsin-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-southeast-georgia-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-southeast-georgia-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-southeast-north-carolina-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-southeast-north-carolina-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-southeast-south-carolina-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-southeast-south-carolina-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-southeast-tennessee-nashville-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-southeast-tennessee-nashville-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-sun-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-sun-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-tennessee-east-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-tennessee-east-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fox-sports-1-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fox-sports-1-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fox-sports-2-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fox-sports-2-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-fx-movie-channel-sd",
     "reason": "failed 3+ consecutive checks"
   },
@@ -1336,11 +2032,99 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-marquee-sports-network-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-marquee-sports-network-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-metv-toons-wjlp2-new-jersey-sd",
     "reason": "failed 3+ consecutive checks"
   },
   {
     "id": "sv-metv-toons-wjlp2-new-jersey-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-midatlantic-sports-network-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-midatlantic-sports-network-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-monumental-sports-network-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-monumental-sports-network-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nba-tv-usa-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nba-tv-usa-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nbc-sports-bay-area-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nbc-sports-bay-area-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nbc-sports-boston-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nbc-sports-boston-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nbc-sports-california-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nbc-sports-california-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nbc-sports-philadelphia-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nbc-sports-philadelphia-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-new-england-sports-network-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-new-england-sports-network-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nfl-network-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nfl-network-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nfl-redzone-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nfl-redzone-hd",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1372,6 +2156,86 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-sny-sportsnet-new-york-comcast-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sny-sportsnet-new-york-comcast-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-spectrum-sportsnet-la-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-spectrum-sportsnet-la-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-spectrum-sportsnet-lakers-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-spectrum-sportsnet-lakers-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sportsnet-east-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sportsnet-east-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sportsnet-360-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sportsnet-360-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sportsnet-one-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sportsnet-one-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sportsnet-ontario-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sportsnet-ontario-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sportsnet-pacific-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sportsnet-pacific-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sportsnet-pittsburgh-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sportsnet-pittsburgh-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sportsnet-west-sd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sportsnet-west-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-teennick-eastern-sd",
     "reason": "failed 3+ consecutive checks"
   },
@@ -1400,6 +2264,46 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-minnesota-timberwolves-atlanta-hawks-12-31-3-10-pm-et",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-orlando-magic-indiana-pacers-12-31-3-10-pm-et",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-new-orleans-pelicans-chicago-bulls-12-31-7-10-pm-et",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-denver-nuggets-toronto-raptors-12-31-7-40-pm-et",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-portland-trail-blazers-oklahoma-city-thunder-12-31-8-10-p",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-washington-wizards-milwaukee-bucks-12-31-8-10-pm-et",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-astro-premier-sports",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-astro-sports-plus",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-astro-sports-uhd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-bein-sports-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-blast-sports",
     "reason": "failed 3+ consecutive checks"
   },
@@ -1413,6 +2317,10 @@
   },
   {
     "id": "sv-cartoonito",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-cbs-sports-golazo",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1440,7 +2348,63 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-espn-2",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-espn-news",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-eurosport",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-network-extra",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-sports-network-southwest",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fox-sports-3",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-go3-sport",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-go3-sport-2",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-go3-sport-open",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-gtv",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nba-tv-nbalp",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nba-tv-hdtv",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nba-tv-philippines",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nba-tv-usa",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nfl-redzone-network",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1468,7 +2432,295 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-premier-sports-1-uk",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-premier-sports-2-uk",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-setanta-sports-1",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-eurosport-1",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-eurosport-2",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-sky-kids-uk",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-1-de",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-2-de",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-3-de",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-4-de",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-5-de",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-6-de",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-7-de",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-8-de",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-9-de",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-10-de",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-bundesliga-de",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-bundesliga-1-de",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-bundesliga-2-de",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-bundesliga-3-de",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-bundesliga-4-de",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-bundesliga-5-de",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-bundesliga-6-de",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-bundesliga-7-de",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-bundesliga-8-de",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-bundesliga-9-de",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-bundesliga-10-de",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-24",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-arena",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-calcio",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-f1",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-f1-de",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-max",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-motogp",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-nba",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-uno",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sports-action-uk",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sports-cricket-uk",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sports-f1-uhd-uk",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sports-f1-uk",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sports-football-uk",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sports-golf-uk",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-golf-de",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sports-main-event-uhd-uk",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sports-main-event-uk",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sports-mix-uk",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-mix-de",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sports-news-uk",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-news-de",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sports-plus-uk",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sports-premier-league-uk",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-premier-league-de",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sports-racing-uk",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sports-tennis-it",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sports-tennis-uk",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-tennis-de",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-top-event-de",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sport-1",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sport-1-baltic",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sport-2-baltic",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sport-4",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sports-bay-area",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sports-boston",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sports-california",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sports-philadelphia",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sportsnet-360",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sportsnet-east",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sportsnet-one",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sportsnet-ontario",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sportsnet-pacific",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sportsnet-west",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sportsnet-world",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-tap-sports",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1512,7 +2764,19 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-nfl-preseason-all-access",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-colors-infinity-lite",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-boxing-tv",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-motorvision-tv",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1521,6 +2785,14 @@
   },
   {
     "id": "sv-baby-first",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-samsung-showcase",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fanduel-tv-extra",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1564,6 +2836,30 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-l-equipe-live-1",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-l-equipe-live-2",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sailing-channel",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-gfn-soccer-tv",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-motortrend",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sport-1-motor",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-wonderland-kids-tv",
     "reason": "failed 3+ consecutive checks"
   },
@@ -1573,6 +2869,22 @@
   },
   {
     "id": "sv-family-rakuten-tv",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-jesser",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nascar",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-real-madrid",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-uefa-tv",
     "reason": "failed 3+ consecutive checks"
   },
   {
