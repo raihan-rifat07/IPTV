@@ -248,10 +248,6 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-suriyan-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-thanima",
     "reason": "failed 3+ consecutive checks"
   },
@@ -544,7 +540,215 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-9go-geo-blocked",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ani",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-babytv-latin-america",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-babytv-turkiye-geo-blocked",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-balapan",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-bbc-four-cbeebies",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-bilim-ilim-not-24-7",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-biznet-kids",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-boing-plus",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-box-kids-tv",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-canal-infantil",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-carousel-international",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-cartoon-network-italy",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-cartoon-network-japan-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-cartoon-network-asia-thailand",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-cartoon-network-cee-germany",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-cartoon-network-cee-poland",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-cartoon-network-latin-america",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-cartoon-network-latin-america-north-atlantic",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-cartoon-network-western-europe-portugal",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-cartoonito-cee-poland",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-cartoonito-latin-america",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-cbbc-geo-blocked",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-cbbc-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-cbeebies-poland",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-cbeebies-united-kingdom-geo-blocked",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-cbeebies-united-kingdom-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-clan-internacional",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-cufo",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-dea-kids",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-detvora",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-disney-channel-japan",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-disney-channel-portugal",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-disney-channel-latin-america-panregional-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-disney-channel-latin-america-south",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-disney-jr-france",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-disney-jr-turkiye-geo-blocked",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-disney-jr-latin-america-south-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-disney-junior-united-states",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-disney-tv",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-disney-xd-united-states",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-dr-ramasjang",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ekids",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ert-kids-geo-blocked",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-eureka-geo-blocked",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fmh-kids",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-giggle-mug",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-gloob",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-gloob-web-not-24-7",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-golden-eagle-cartoon",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-gulli-girl",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-hodhod-farsi-tv",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-jiangxi-children-s-channel",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -552,7 +756,55 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-kidoo-geo-blocked",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-kids-tv",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-kidzone-max-sd-geo-blocked",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-lale",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-lucas-friends",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-mama",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-mimi-tv",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-mini-disco-geo-blocked",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-mult",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-mult-international",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-mult-i-muzyka",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-multilandia",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-my-kidz",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -560,7 +812,63 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-nick-jr-croatia",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nick-jr-germany",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-nick-jr-poland-576i",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nick-schweiz",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nickelodeon-australia-geo-blocked",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nickelodeon-croatia",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nickelodeon-italy",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nickelodeon-netherlands",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nickelodeon-poland",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nickelodeon-portugal",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nickelodeon-asia-hd-1080i",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nickelodeon-asia-indonesia",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nickonline-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nickonline-bob-esponja-not-24-7",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nicktoons-germany",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -568,7 +876,87 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-nicktoons-adria",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nrk-super-1080i-geo-blocked",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-o-international",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-pakapaka",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-persiana-teen",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-pingviins",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-polsat-jimjam-576i",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-pop-up-geo-blocked",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-qtv-6",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-radost-moya",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ru-tv-kids",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ryzhiy",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sbt-kids-geo-blocked",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-shandong-tv-children-s-channel-geo-blocked",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-shin-chan",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-solnce",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sts-kids",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-supergeroi",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sx3-geo-blocked",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-teennick-poland-576i",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-teennick-united-states",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -576,11 +964,195 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-tiji",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-tnt-kids-tv",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-toongoggles",
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-tv-arberia-3-femije",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-tv-bahoriston",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-unikum",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-v-gostyakh-u-skazki",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-vtv-indonesia-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-you-man-cartoon-channel",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-zhejiang-children-s-channel",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-gtv-guatemala-not-24-7",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-movistar-plus",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-my-tv-cambodia",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ndtv-lanka",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-yes",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-alfa-sport-not-24-7",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-arena-sport-1",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-arena-sport-1-premium",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-arena-sport-2",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-arena-sport-premium-m1",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-arena-sport-premium-m2",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-arena-sport-premium-m3",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-awapa-sports-tv-not-24-7",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-aym-sports",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-azteca-deportes-network",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-band-sports",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-belarus-5-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-boks-tv",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-canal-do-inter-not-24-7",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-canal-golf",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-canal-sport-2-sk",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-canal-sport-3-sk",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-canal-sport-4-sk",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-canal-sport-5-sk",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-canal-sport-6-sk",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-canal-sport-7-sk",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-canal-sport-8-sk",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-canal-sport-sk",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-cbc-sport-geo-blocked",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-combate",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-dazn-1-germany",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-dazn-1-portugal",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-dazn-2-germany",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-dazn-f1",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-deportv",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-dsports-2",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-dsports",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-el-heddaf-tv",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -600,11 +1172,131 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-espn-2-latin-america-argentina",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-espn-3",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-espn-3-latin-america",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-espn-3-latin-america-argentina",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-espn-4-latin-america",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-espn-7-latin-america",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-espn-united-states",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-espn-deportes-hd",
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-espn-latin-america",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-espn-latin-america-argentina",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-espn-latin-america-mexico",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-espn-premium",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-espn-premium-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-esport3-geo-blocked",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-european-racing-channel",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-eurosport-1-portugal",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-eurosport-1-romania",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-eurosport-1-serbia",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-eurosport-1-spain",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-eurosport-1-polska",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-eurosport-2-portugal",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-eurosport-2-romania",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-eurosport-2-spain",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-eurosport-2-turkiye",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-eurosport-2-polska",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-eurosport-3-polska",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-eurosport-france",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-eurosport-norway",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-extreme-sports-channel",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-f1-channel",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-fight-network",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-fightbox-poland-576i",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -616,7 +1308,83 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-futv",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-golf-channel-united-states",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-hard-knocks-not-24-7",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-jiangsu-sports-leisure-channel",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-k19",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-khl",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-l1",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-lazio-style-channel-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-loverseny-kozvetites",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-lrt-plius-geo-blocked",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-maincast-sport",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-marquee-sports-network",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-match4",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-match-arena",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-match-boets",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-match-igra",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-match-planeta",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-match-strana",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-match-ultra",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-meridiano-tv",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -624,7 +1392,75 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-movistar-deportes",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-multivision-sports-not-24-7",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-n-sports",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-okko-futbol",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-olympic-channel-geo-blocked",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-overtime",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-polsat-sport-fight",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-polsat-sport-premium-1",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-polsat-sport-premium-2",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-prima-sport-4-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-radio-turrialba-tv-sports-not-24-7",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-rtsh-sport",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-russian-extreme",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-shandong-tv-sports-channel-geo-blocked",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sharjah-sports-geo-blocked",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ski-tv-not-24-7",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-racing-2-geo-blocked",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-f1-germany",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -632,11 +1468,95 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-sky-sport-mix",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-news",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-tennis",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sport-top-event",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sports-1",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sports-2",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sports-f1",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sports-football",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sports-news-ireland",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sports-news-united-kingdom",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sky-sports-nfl",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sport-1-slovakia",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sport-2-slovakia",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sport-kyrgyzstan-not-24-7",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sport-tv1",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sport-tv2",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sport-tv5",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sport-tv6",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sport-tv7",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-sport-tv",
     "reason": "failed 3+ consecutive checks"
   },
   {
     "id": "sv-sport-tv",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sport-qazaqstan",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sportitalia-24-geo-blocked",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -644,7 +1564,99 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-sportitalia-motori-geo-blocked",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-sportitalia-solocalcio",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sportsmax-news",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sportv-2",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sportv-3",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sporty-tv",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sqala-tv",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-start-triumf",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-supertennis",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-suspilne-sport-geo-blocked",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-tdm-sports",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-the-cycling-channel",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-tjk-tv-2-not-24-7",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-tnt-sports-premium-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-tv-2-sport",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-tv-cuatro-4-3",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-tvmatic-fight",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-tvri-sport",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-upl-tv",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-usa-network",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-v-sport-golf",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-viju-sport",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-vital-drive",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-wapa-tv-4-2-not-24-7",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -652,7 +1664,51 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-donbass-online-not-24-7",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-e-tv-news-sport",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-andina-rtv",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-rtv-glas-drine-not-24-7",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-star-plus-televizija-not-24-7",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-sony-canal-novelas",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-sony-movies-brazil",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-anime-vision",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-anime-vision-classics",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-dreamworks-channel-asia",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-dreamworks-channel-latin-america",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-lost-cartoon-treasures",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -660,7 +1716,59 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-afbtv-kupang-not-24-7",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-antv-indonesia",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-bbc-one-channel-islands-geo-blocked",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-btv-panama-not-24-7",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-drtv-international",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-gtv-indonesia-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-hbtv",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ntv-russia",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ntv-russia-hd",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-of-tv-offenbach",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-rbtv-jogja-not-24-7",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-rtv-parkstad",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-rtvc-cardedeu",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-rtvs1",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -729,10 +1837,6 @@
   },
   {
     "id": "sv-rtv-1",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-esport3",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -844,10 +1948,6 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-bd-eurosport-hd",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-bd-sony-ten-sports-1-hd",
     "reason": "failed 3+ consecutive checks"
   },
@@ -857,6 +1957,10 @@
   },
   {
     "id": "sv-bd-sony-ten-cricket",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-bd-eurosport-hd",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1400,10 +2504,6 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-nhk-g-hd-primehome",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-fuji-tv-hd-primehome",
     "reason": "failed 3+ consecutive checks"
   },
@@ -1476,19 +2576,11 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-bs-ntv-primehome",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-bs-tv-tokyo-primehome",
     "reason": "failed 3+ consecutive checks"
   },
   {
     "id": "sv-jsport-1-primehome",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-jsport-2-primehome",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1533,10 +2625,6 @@
   },
   {
     "id": "sv-sport-live-plus",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-gaora-sports-primehome",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1624,19 +2712,11 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-mlb-channel",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-milb",
     "reason": "failed 3+ consecutive checks"
   },
   {
     "id": "sv-slvr",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-unbeaten-sports-channel",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -2752,10 +3832,6 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-champaign-government-television-cgtv-champaign-il",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-sgtv-seminole-county-fl",
     "reason": "failed 3+ consecutive checks"
   },
@@ -2880,6 +3956,10 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-nhl",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-real-madrid",
     "reason": "failed 3+ consecutive checks"
   },
@@ -2888,7 +3968,23 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-kkrtv-not-24-7",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-lbfd-rtv",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-nick-jr",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-al-jazeera-documentary",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-khl-prime",
     "reason": "failed 3+ consecutive checks"
   }
 ]
