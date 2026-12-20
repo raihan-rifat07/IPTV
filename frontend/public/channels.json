@@ -120,6 +120,18 @@
     "status": "online"
   },
   {
+    "id": "sv-news-21-bangla-tv",
+    "name": "News 21 Bangla TV",
+    "logo": "https://i.imgur.com/ijuJfmd.png",
+    "url": "http://103.190.133.68:1935/news21live/live/playlist.m3u8",
+    "category": "news",
+    "country": "BD",
+    "language": "Bangla",
+    "tvgId": "news-21-bangla-tv",
+    "isHls": true,
+    "status": "online"
+  },
+  {
     "id": "sv-ntv",
     "name": "NTV",
     "logo": "https://i.imgur.com/HIyUzLM.png",
@@ -140,6 +152,18 @@
     "country": "BD",
     "language": "Bangla",
     "tvgId": "rajdhani-tv",
+    "isHls": true,
+    "status": "online"
+  },
+  {
+    "id": "sv-rtv",
+    "name": "RTV",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/e/ed/RTV_OOE_Logo.png",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8",
+    "category": "entertainment",
+    "country": "BD",
+    "language": "Bangla",
+    "tvgId": "rtv",
     "isHls": true,
     "status": "online"
   },
@@ -1188,18 +1212,6 @@
     "status": "online"
   },
   {
-    "id": "sv-b4u-bhojpuri",
-    "name": "B4U Bhojpuri",
-    "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/B4U-BHOJPURI-LOGO-transparent.png",
-    "url": "https://cdnb4u.wiseplayout.com/B4U_Bhojpuri/master.m3u8",
-    "category": "entertainment",
-    "country": "IN",
-    "language": "Hindi",
-    "tvgId": "b4u-bhojpuri",
-    "isHls": true,
-    "status": "unstable"
-  },
-  {
     "id": "sv-b4u-kadak",
     "name": "B4U Kadak",
     "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/B4U-Kadak-BLACK-transparent.png",
@@ -1365,7 +1377,7 @@
     "language": "Hindi",
     "tvgId": "bharat-atoz",
     "isHls": true,
-    "status": "unstable"
+    "status": "online"
   },
   {
     "id": "sv-bharat-express",
@@ -1389,7 +1401,7 @@
     "language": "Hindi",
     "tvgId": "bhi-channel",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-bhojpuri-cinema",
@@ -1605,7 +1617,7 @@
     "language": "Hindi",
     "tvgId": "chardikla-time-tv",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-chardikla-time-tv-north-america",
@@ -3525,7 +3537,7 @@
     "language": "Hindi",
     "tvgId": "hstv",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-ibc-24",
@@ -4220,6 +4232,18 @@
     "country": "IN",
     "language": "Hindi",
     "tvgId": "kcn-kasargod",
+    "isHls": true,
+    "status": "online"
+  },
+  {
+    "id": "sv-kerala-today-tv",
+    "name": "Kerala Today TV",
+    "logo": "https://play-lh.googleusercontent.com/JpdLqTP2IiQDuLkr_jw0QeeDHfHOPd-vk00pnPF06f95Jca01t7v2BbrSENDeNuHktB2t0EbSfk_XyXvvUAumQ",
+    "url": "https://live.skystream.in/live/krlatoday/index.m3u8",
+    "category": "entertainment",
+    "country": "IN",
+    "language": "Hindi",
+    "tvgId": "kerala-today-tv",
     "isHls": true,
     "status": "online"
   },
@@ -6266,7 +6290,7 @@
     "language": "Hindi",
     "tvgId": "periyar-vision",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-pickleball-now-geo-blocked",
@@ -7370,7 +7394,7 @@
     "language": "Hindi",
     "tvgId": "sangeet-bangla-geo-blocked",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-sangeet-bhojpuri",
@@ -7781,18 +7805,6 @@
     "status": "online"
   },
   {
-    "id": "sv-sony-aath",
-    "name": "Sony Aath",
-    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_8/images/LOGO_HD/image.png",
-    "url": "http://27.124.71.27/Sony_Aath/index.m3u8",
-    "category": "entertainment",
-    "country": "IN",
-    "language": "Hindi",
-    "tvgId": "sony-aath",
-    "isHls": true,
-    "status": "unstable"
-  },
-  {
     "id": "sv-sony-entertainment-television-hd",
     "name": "Sony Entertainment Television HD",
     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SET/images/LOGO_HD/image.png",
@@ -7958,7 +7970,7 @@
     "language": "Hindi",
     "tvgId": "steelbird-music-not-24-7",
     "isHls": true,
-    "status": "unstable"
+    "status": "online"
   },
   {
     "id": "sv-studio-one",
@@ -8426,7 +8438,7 @@
     "language": "Hindi",
     "tvgId": "thendral-tv",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-times-now-navbharat",
@@ -9014,7 +9026,7 @@
     "language": "Hindi",
     "tvgId": "vision",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-vision-beats",
@@ -9614,6 +9626,18 @@
     "language": "Hindi",
     "tvgId": "disney-international-hd",
     "isHls": true,
+    "status": "unstable"
+  },
+  {
+    "id": "sv-discovery-science",
+    "name": "Discovery Science",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png",
+    "url": "http://edge01.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8",
+    "category": "documentary",
+    "country": "IN",
+    "language": "Hindi",
+    "tvgId": "discovery-science",
+    "isHls": true,
     "status": "online"
   },
   {
@@ -9917,18 +9941,6 @@
     "status": "online"
   },
   {
-    "id": "sv-hum-tv",
-    "name": "Hum TV",
-    "logo": "https://upload.wikimedia.org/wikipedia/en/e/e4/Hum_TV_2013.png",
-    "url": "https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/playlist_dvr.m3u8",
-    "category": "entertainment",
-    "country": "PK",
-    "language": "Urdu",
-    "tvgId": "hum-tv",
-    "isHls": true,
-    "status": "unstable"
-  },
-  {
     "id": "sv-hum-tv-sd",
     "name": "Hum TV SD",
     "logo": "https://upload.wikimedia.org/wikipedia/en/e/e4/Hum_TV_2013.png",
@@ -10057,6 +10069,18 @@
     "country": "PK",
     "language": "Urdu",
     "tvgId": "madani-channel-bangla",
+    "isHls": true,
+    "status": "online"
+  },
+  {
+    "id": "sv-madani-channel-english",
+    "name": "Madani Channel English",
+    "logo": "https://i.imgur.com/Abi9j0A.png",
+    "url": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/c6a600b0-82cb-454a-8953-2bb2bb372edc/master.m3u8",
+    "category": "entertainment",
+    "country": "PK",
+    "language": "Urdu",
+    "tvgId": "madani-channel-english",
     "isHls": true,
     "status": "online"
   },
@@ -10529,6 +10553,18 @@
     "status": "online"
   },
   {
+    "id": "sv-bang-bang",
+    "name": "Bang Bang",
+    "logo": "https://i.imgur.com/lpS2PpS.png",
+    "url": "http://edge01.cdn.omxx.net/live/al/al/unit/bang_bang/index.m3u8",
+    "category": "kids",
+    "country": "INTL",
+    "language": "English",
+    "tvgId": "bang-bang",
+    "isHls": true,
+    "status": "online"
+  },
+  {
     "id": "sv-baraem",
     "name": "Baraem",
     "logo": "https://i.imgur.com/7woV4Cz.png",
@@ -10949,18 +10985,6 @@
     "status": "online"
   },
   {
-    "id": "sv-cartoon-network-latin-america-brazil",
-    "name": "Cartoon Network Latin America Brazil",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-    "url": "https://streaming.sattvgo.com.br/CARTOON_HD/playlist.m3u8",
-    "category": "kids",
-    "country": "INTL",
-    "language": "English",
-    "tvgId": "cartoon-network-latin-america-brazil",
-    "isHls": true,
-    "status": "unstable"
-  },
-  {
     "id": "sv-cartoon-network-latin-america-south-atlantic",
     "name": "Cartoon Network Latin America South Atlantic",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
@@ -10970,7 +10994,7 @@
     "language": "English",
     "tvgId": "cartoon-network-latin-america-south-atlantic",
     "isHls": true,
-    "status": "unstable"
+    "status": "online"
   },
   {
     "id": "sv-cartoon-network-latin-america-south-pacific",
@@ -11069,16 +11093,16 @@
     "status": "online"
   },
   {
-    "id": "sv-cartoonito-latin-america-brazil",
-    "name": "Cartoonito Latin America Brazil",
+    "id": "sv-cartoonito-latin-america-mexico",
+    "name": "Cartoonito Latin America Mexico",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
-    "url": "https://streaming.sattvgo.com.br/BOOMERANG_HD/playlist.m3u8",
+    "url": "https://streaming.onnethn.com/CARTOONITO/playlist.m3u8",
     "category": "kids",
     "country": "INTL",
     "language": "English",
-    "tvgId": "cartoonito-latin-america-brazil",
+    "tvgId": "cartoonito-latin-america-mexico",
     "isHls": true,
-    "status": "unstable"
+    "status": "online"
   },
   {
     "id": "sv-cartoonito-mena",
@@ -11089,6 +11113,18 @@
     "country": "INTL",
     "language": "English",
     "tvgId": "cartoonito-mena",
+    "isHls": true,
+    "status": "online"
+  },
+  {
+    "id": "sv-cbeebies-poland",
+    "name": "CBeebies (Poland)",
+    "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/1/16/CBeebies.svg/960px-CBeebies.svg.png",
+    "url": "https://gist.githubusercontent.com/xykt-fix/e01ce187bbad74d0a0c5a86e0fc1b885/raw/eb00491161b819c2321733e929a27aeb2972b416/cbeeb-stream.m3u8",
+    "category": "kids",
+    "country": "INTL",
+    "language": "English",
+    "tvgId": "cbeebies-poland",
     "isHls": true,
     "status": "online"
   },
@@ -11189,6 +11225,18 @@
     "status": "online"
   },
   {
+    "id": "sv-cufo",
+    "name": "Cufo",
+    "logo": "https://i.imgur.com/GbBHtwD.png",
+    "url": "http://edge01.cdn.omxx.net/live/al/al/unit/cufo/index.m3u8",
+    "category": "kids",
+    "country": "INTL",
+    "language": "English",
+    "tvgId": "cufo",
+    "isHls": true,
+    "status": "online"
+  },
+  {
     "id": "sv-cula4-not-24-7",
     "name": "Cula4[Not 24/7]",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Cula4_Purple_2022_%281%29.svg/960px-Cula4_Purple_2022_%281%29.svg.png",
@@ -11262,18 +11310,6 @@
     "status": "online"
   },
   {
-    "id": "sv-discovery-kids-latin-america-brazil",
-    "name": "Discovery Kids Latin America Brazil",
-    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",
-    "url": "https://streaming.sattvgo.com.br/DISCOVERY_KIDS_HD/playlist.m3u8",
-    "category": "kids",
-    "country": "INTL",
-    "language": "English",
-    "tvgId": "discovery-kids-latin-america-brazil",
-    "isHls": true,
-    "status": "unstable"
-  },
-  {
     "id": "sv-discovery-kids-latin-america-chile",
     "name": "Discovery Kids Latin America Chile",
     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",
@@ -11307,7 +11343,7 @@
     "language": "English",
     "tvgId": "disney-channel-belgium",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-disney-channel-bulgaria-576i",
@@ -11478,6 +11514,18 @@
     "status": "online"
   },
   {
+    "id": "sv-disney-junior-poland",
+    "name": "Disney Junior (Poland)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",
+    "url": "http://111.88.7.92:8000/play/a00o/index.m3u8",
+    "category": "kids",
+    "country": "INTL",
+    "language": "English",
+    "tvgId": "disney-junior-poland",
+    "isHls": true,
+    "status": "online"
+  },
+  {
     "id": "sv-disney-junior-romania-576i",
     "name": "Disney Junior (Romania) (576i)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",
@@ -11490,26 +11538,26 @@
     "status": "online"
   },
   {
-    "id": "sv-disney-xd-poland",
-    "name": "Disney XD (Poland)",
+    "id": "sv-disney-junior-united-states-not-24-7",
+    "name": "Disney Junior (United States)[Not 24/7]",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/960px-2024_Disney_Jr._Logo.svg.png",
+    "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NTIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTQ4Njc4ODI0MDR9",
+    "category": "kids",
+    "country": "INTL",
+    "language": "English",
+    "tvgId": "disney-junior-united-states-not-24-7",
+    "isHls": true,
+    "status": "online"
+  },
+  {
+    "id": "sv-disney-xd",
+    "name": "Disney XD",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/a/a8/2015_Disney_XD_logo.svg",
     "url": "http://185.227.34.179:8080/disney-xd/index.m3u8",
     "category": "kids",
     "country": "INTL",
     "language": "English",
-    "tvgId": "disney-xd-poland",
-    "isHls": true,
-    "status": "online"
-  },
-  {
-    "id": "sv-disney-xd-united-states",
-    "name": "Disney XD (United States)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/2015_Disney_XD_logo.svg/960px-2015_Disney_XD_logo.svg.png",
-    "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5MjgzNDQ3OTB9",
-    "category": "kids",
-    "country": "INTL",
-    "language": "English",
-    "tvgId": "disney-xd-united-states",
+    "tvgId": "disney-xd",
     "isHls": true,
     "status": "online"
   },
@@ -11781,7 +11829,7 @@
     "id": "sv-irib-omid",
     "name": "IRIB Omid",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/IRIB_Omid.svg/500px-IRIB_Omid.svg.png",
-    "url": "https://ncdn.telewebion.ir/omid/live/playlist.m3u8",
+    "url": "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_omid/index.m3u8",
     "category": "kids",
     "country": "INTL",
     "language": "English",
@@ -12498,6 +12546,18 @@
     "status": "online"
   },
   {
+    "id": "sv-nickelodeon-italy",
+    "name": "Nickelodeon (Italy)",
+    "logo": "https://i.imgur.com/E84jnP8.png",
+    "url": "http://edge01.cdn.omxx.net/live/it/it/unit/nickelodeon/index.m3u8",
+    "category": "kids",
+    "country": "INTL",
+    "language": "English",
+    "tvgId": "nickelodeon-italy",
+    "isHls": true,
+    "status": "online"
+  },
+  {
     "id": "sv-nickelodeon-romania-576i",
     "name": "Nickelodeon (Romania) (576i)",
     "logo": "https://static.wikia.nocookie.net/logopedia/images/6/60/Nickelodeon_Splat_2023.png/revision/latest?cb=20241009234318",
@@ -12530,6 +12590,18 @@
     "country": "INTL",
     "language": "English",
     "tvgId": "nickelodeon-united-kingdom",
+    "isHls": true,
+    "status": "online"
+  },
+  {
+    "id": "sv-nickelodeon-united-states",
+    "name": "Nickelodeon (United States)",
+    "logo": "https://i.imgur.com/E84jnP8.png",
+    "url": "http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8",
+    "category": "kids",
+    "country": "INTL",
+    "language": "English",
+    "tvgId": "nickelodeon-united-states",
     "isHls": true,
     "status": "online"
   },
@@ -12603,7 +12675,7 @@
     "language": "English",
     "tvgId": "nickelodeon-flanders",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-nickelodeon-global",
@@ -12771,7 +12843,7 @@
     "language": "English",
     "tvgId": "nicktoons-romania",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-nicktoons-united-states",
@@ -13374,6 +13446,18 @@
     "status": "online"
   },
   {
+    "id": "sv-polsat-jimjam",
+    "name": "Polsat JimJam",
+    "logo": "https://i.imgur.com/GjppUlg.png",
+    "url": "http://185.227.34.179:8080/jimjam/index.m3u8",
+    "category": "kids",
+    "country": "INTL",
+    "language": "English",
+    "tvgId": "polsat-jimjam",
+    "isHls": true,
+    "status": "online"
+  },
+  {
     "id": "sv-pooya-tv",
     "name": "Pooya TV",
     "logo": "https://upload.wikimedia.org/wikipedia/fa/5/5a/POOYA_tv_2.png",
@@ -13419,7 +13503,7 @@
     "language": "English",
     "tvgId": "reino-infantil",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-ric",
@@ -13736,6 +13820,18 @@
     "status": "online"
   },
   {
+    "id": "sv-teletoon",
+    "name": "Teletoon+",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/T%C3%A9l%C3%A9toon%2B_Logo.png/960px-T%C3%A9l%C3%A9toon%2B_Logo.png",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8",
+    "category": "kids",
+    "country": "INTL",
+    "language": "English",
+    "tvgId": "teletoon",
+    "isHls": true,
+    "status": "online"
+  },
+  {
     "id": "sv-teletubbies",
     "name": "Teletubbies",
     "logo": "https://i.imgur.com/J9iWjWL.png",
@@ -13770,6 +13866,30 @@
     "tvgId": "tiguerito-tv-not-24-7",
     "isHls": true,
     "status": "online"
+  },
+  {
+    "id": "sv-tiji-france",
+    "name": "TiJi (France)",
+    "logo": "https://i.imgur.com/ZjsfAGb.png",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/tiji/index.m3u8",
+    "category": "kids",
+    "country": "INTL",
+    "language": "English",
+    "tvgId": "tiji-france",
+    "isHls": true,
+    "status": "online"
+  },
+  {
+    "id": "sv-tiji-russia",
+    "name": "TiJi (Russia)",
+    "logo": "https://i.imgur.com/QCOUJ30.png",
+    "url": "http://flussonic.linkintel.ru/tiji/index.m3u8",
+    "category": "kids",
+    "country": "INTL",
+    "language": "English",
+    "tvgId": "tiji-russia",
+    "isHls": true,
+    "status": "unstable"
   },
   {
     "id": "sv-tiny-pop",
@@ -13900,6 +14020,18 @@
     "country": "INTL",
     "language": "English",
     "tvgId": "tralala-tv",
+    "isHls": true,
+    "status": "online"
+  },
+  {
+    "id": "sv-tring-tring",
+    "name": "Tring Tring",
+    "logo": "https://i.imgur.com/VrXyMt5.png",
+    "url": "http://edge01.cdn.omxx.net/live/al/al/unit/tring_tring/index.m3u8",
+    "category": "kids",
+    "country": "INTL",
+    "language": "English",
+    "tvgId": "tring-tring",
     "isHls": true,
     "status": "online"
   },
@@ -14060,18 +14192,6 @@
     "status": "online"
   },
   {
-    "id": "sv-urban-kids",
-    "name": "Urban Kids",
-    "logo": "https://i.imgur.com/bDIeiIH.png",
-    "url": "https://streaming.sattvgo.com.br/URBAN_KIDS/playlist.m3u8",
-    "category": "kids",
-    "country": "INTL",
-    "language": "English",
-    "tvgId": "urban-kids",
-    "isHls": true,
-    "status": "unstable"
-  },
-  {
     "id": "sv-vtv-indonesia",
     "name": "VTV (Indonesia)",
     "logo": "https://i.postimg.cc/cJRJr3BR/2560px-VTV-Indonesia-White-2023-svg.png",
@@ -14170,6 +14290,18 @@
     "status": "online"
   },
   {
+    "id": "sv-animationvideophoto-webtv",
+    "name": "AnimationVideoPhoto WebTV",
+    "logo": "https://direct.animationvideophoto.fr/logo/logo-webtv.png",
+    "url": "https://direct.animationvideophoto.fr/avptv/auto/index.m3u8",
+    "category": "music",
+    "country": "BD",
+    "language": "Bangla",
+    "tvgId": "animationvideophoto-webtv",
+    "isHls": true,
+    "status": "online"
+  },
+  {
     "id": "sv-axn-white-united-states-czechrepublic",
     "name": "AXN White (United States) CzechRepublic",
     "logo": "https://i.imgur.com/47IKxmt.png",
@@ -14191,7 +14323,7 @@
     "language": "Bangla",
     "tvgId": "btv-uganda",
     "isHls": true,
-    "status": "unstable"
+    "status": "online"
   },
   {
     "id": "sv-discovery-channel-southeast-asia",
@@ -14240,18 +14372,6 @@
     "tvgId": "itv-deportes",
     "isHls": true,
     "status": "online"
-  },
-  {
-    "id": "sv-mrtv-entertainment",
-    "name": "MRTV Entertainment",
-    "logo": "https://i.imgur.com/c9q6oT0.png",
-    "url": "https://mrtvott.com/cache/MRTV-Ent-HD/master.m3u8",
-    "category": "entertainment",
-    "country": "BD",
-    "language": "Bangla",
-    "tvgId": "mrtv-entertainment",
-    "isHls": true,
-    "status": "unstable"
   },
   {
     "id": "sv-nhk-world-premium",
@@ -14431,7 +14551,7 @@
     "language": "English",
     "tvgId": "vinh-long-tv-4",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-xpertv",
@@ -14598,6 +14718,18 @@
     "country": "INTL",
     "language": "English",
     "tvgId": "acc-digital-network",
+    "isHls": true,
+    "status": "online"
+  },
+  {
+    "id": "sv-acc-network",
+    "name": "ACC Network",
+    "logo": "https://i.imgur.com/TpCkbkT.png",
+    "url": "http://23.237.104.106:8080/USA_ACCN/index.m3u8",
+    "category": "sports",
+    "country": "INTL",
+    "language": "English",
+    "tvgId": "acc-network",
     "isHls": true,
     "status": "online"
   },
@@ -15298,18 +15430,6 @@
     "status": "online"
   },
   {
-    "id": "sv-betis-tv",
-    "name": "Betis TV",
-    "logo": "https://i.imgur.com/OI7kQzs.png",
-    "url": "https://betistv-live.flumotion.com/amIKPhPFcG88HBZ85cpsVg/1797551083/betistv/live_all/playlist.m3u8",
-    "category": "sports",
-    "country": "INTL",
-    "language": "English",
-    "tvgId": "betis-tv",
-    "isHls": true,
-    "status": "unstable"
-  },
-  {
     "id": "sv-bicolor",
     "name": "Bicolor+",
     "logo": "https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/00/1790182833200/6a8e1eb7f5d6_640_360.png",
@@ -15402,6 +15522,18 @@
     "country": "INTL",
     "language": "English",
     "tvgId": "canal-showsport",
+    "isHls": true,
+    "status": "online"
+  },
+  {
+    "id": "sv-canal-foot",
+    "name": "Canal+ Foot",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Canal%2BFoot.png",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8",
+    "category": "sports",
+    "country": "INTL",
+    "language": "English",
+    "tvgId": "canal-foot",
     "isHls": true,
     "status": "online"
   },
@@ -15767,18 +15899,6 @@
     "status": "online"
   },
   {
-    "id": "sv-espn-3-hd",
-    "name": "ESPN 3 HD",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png",
-    "url": "https://streaming.sattvgo.com.br/ESPN3_HD/playlist.m3u8",
-    "category": "sports",
-    "country": "INTL",
-    "language": "English",
-    "tvgId": "espn-3-hd",
-    "isHls": true,
-    "status": "unstable"
-  },
-  {
     "id": "sv-espn-4",
     "name": "ESPN 4",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
@@ -15787,18 +15907,6 @@
     "country": "INTL",
     "language": "English",
     "tvgId": "espn-4",
-    "isHls": true,
-    "status": "online"
-  },
-  {
-    "id": "sv-espn-4-hd",
-    "name": "ESPN 4 HD",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
-    "url": "https://streaming.sattvgo.com.br/ESPN4_HD/playlist.m3u8",
-    "category": "sports",
-    "country": "INTL",
-    "language": "English",
-    "tvgId": "espn-4-hd",
     "isHls": true,
     "status": "unstable"
   },
@@ -15848,19 +15956,19 @@
     "language": "English",
     "tvgId": "espn-brazil",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
-    "id": "sv-espn-brazil-hd",
-    "name": "ESPN (Brazil) HD",
+    "id": "sv-espn-united-states-geo-blocked",
+    "name": "ESPN (United States)[Geo-blocked]",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
-    "url": "https://streaming.sattvgo.com.br/ESPN_HD/playlist.m3u8",
+    "url": "http://212.5.144.156:8080/espn/index.m3u8",
     "category": "sports",
     "country": "INTL",
     "language": "English",
-    "tvgId": "espn-brazil-hd",
+    "tvgId": "espn-united-states-geo-blocked",
     "isHls": true,
-    "status": "unstable"
+    "status": "online"
   },
   {
     "id": "sv-espn-united-states-hd",
@@ -15871,6 +15979,18 @@
     "country": "INTL",
     "language": "English",
     "tvgId": "espn-united-states-hd",
+    "isHls": true,
+    "status": "unstable"
+  },
+  {
+    "id": "sv-espn-deportes",
+    "name": "ESPN Deportes",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/ESPN_Deportes.svg/960px-ESPN_Deportes.svg.png",
+    "url": "http://168.228.194.242:48002/play/a0of/index.m3u8",
+    "category": "sports",
+    "country": "INTL",
+    "language": "English",
+    "tvgId": "espn-deportes",
     "isHls": true,
     "status": "online"
   },
@@ -16331,6 +16451,18 @@
     "status": "online"
   },
   {
+    "id": "sv-fightbox-poland",
+    "name": "FightBox Poland",
+    "logo": "https://i.imgur.com/mRsnztA.png",
+    "url": "http://205.237.104.26:8080/stream/356/index.m3u8",
+    "category": "sports",
+    "country": "INTL",
+    "language": "English",
+    "tvgId": "fightbox-poland",
+    "isHls": true,
+    "status": "unstable"
+  },
+  {
     "id": "sv-fightbox-rossiya",
     "name": "FightBox Rossiya",
     "logo": "https://i.imgur.com/mRsnztA.png",
@@ -16643,18 +16775,6 @@
     "status": "online"
   },
   {
-    "id": "sv-golf-geo-blocked",
-    "name": "Golf +[Geo-blocked]",
-    "logo": "https://i.imgur.com/WHnddkg.png",
-    "url": "http://tv.streambox.fr/live/testlivestream/testlivestream/49.m3u8",
-    "category": "sports",
-    "country": "INTL",
-    "language": "English",
-    "tvgId": "golf-geo-blocked",
-    "isHls": true,
-    "status": "online"
-  },
-  {
     "id": "sv-golf-channel-czech-republic",
     "name": "Golf Channel (Czech Republic)",
     "logo": "https://www.sms.cz/kategorie/televize/bmp/loga/velka/golfchannel.png",
@@ -16724,7 +16844,7 @@
     "language": "English",
     "tvgId": "htv-sports",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-inter-tv-italy",
@@ -17123,18 +17243,6 @@
     "status": "online"
   },
   {
-    "id": "sv-mrtv-sports-not-24-7",
-    "name": "MRTV Sports [Not 24/7]",
-    "logo": "https://i.imgur.com/cFTR4kC.png",
-    "url": "https://mrtvott.com/cache/MRTV-SPORT/master.m3u8",
-    "category": "sports",
-    "country": "BD",
-    "language": "Bangla",
-    "tvgId": "mrtv-sports-not-24-7",
-    "isHls": true,
-    "status": "unstable"
-  },
-  {
     "id": "sv-mutv",
     "name": "MUTV",
     "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1834.png",
@@ -17264,7 +17372,7 @@
     "language": "English",
     "tvgId": "on-golf",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-on-sports-hd",
@@ -17939,6 +18047,18 @@
     "status": "online"
   },
   {
+    "id": "sv-rmc-sport-1",
+    "name": "RMC Sport 1",
+    "logo": "https://i.imgur.com/NsFTG7u.png",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8",
+    "category": "sports",
+    "country": "INTL",
+    "language": "English",
+    "tvgId": "rmc-sport-1",
+    "isHls": true,
+    "status": "online"
+  },
+  {
     "id": "sv-san-marino-rtv-sport",
     "name": "San Marino RTV Sport",
     "logo": "https://i.imgur.com/PGm944g.png",
@@ -18019,6 +18139,42 @@
     "country": "INTL",
     "language": "English",
     "tvgId": "sky-sport-moto-gp",
+    "isHls": true,
+    "status": "online"
+  },
+  {
+    "id": "sv-sky-sport-tennis-germany",
+    "name": "Sky Sport Tennis (Germany)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Sky_Sport_Tennis.svg/960px-Sky_Sport_Tennis.svg.png",
+    "url": "http://94.130.48.67:8042/stream/55/index.m3u8",
+    "category": "sports",
+    "country": "INTL",
+    "language": "English",
+    "tvgId": "sky-sport-tennis-germany",
+    "isHls": true,
+    "status": "unstable"
+  },
+  {
+    "id": "sv-sky-sport-tennis-italy",
+    "name": "Sky Sport Tennis (Italy)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Sky_Sport_Tennis.svg/960px-Sky_Sport_Tennis.svg.png",
+    "url": "http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+    "category": "sports",
+    "country": "INTL",
+    "language": "English",
+    "tvgId": "sky-sport-tennis-italy",
+    "isHls": true,
+    "status": "online"
+  },
+  {
+    "id": "sv-sky-sport-uno",
+    "name": "Sky Sport Uno",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Sky_Sport_Uno_-_Logo_2020.svg/960px-Sky_Sport_Uno_-_Logo_2020.svg.png",
+    "url": "http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-uno/index.m3u8",
+    "category": "sports",
+    "country": "INTL",
+    "language": "English",
+    "tvgId": "sky-sport-uno",
     "isHls": true,
     "status": "online"
   },
@@ -18237,7 +18393,7 @@
     "language": "English",
     "tvgId": "sportivnyy",
     "isHls": true,
-    "status": "unstable"
+    "status": "online"
   },
   {
     "id": "sv-sports-first-tv",
@@ -18444,6 +18600,18 @@
     "status": "online"
   },
   {
+    "id": "sv-the-cowboy-channel-canada",
+    "name": "The Cowboy Channel Canada",
+    "logo": "https://i.imgur.com/xwntWOP.png",
+    "url": "https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-distrotvus/playlist.m3u8",
+    "category": "sports",
+    "country": "INTL",
+    "language": "English",
+    "tvgId": "the-cowboy-channel-canada",
+    "isHls": true,
+    "status": "online"
+  },
+  {
     "id": "sv-tigo-sports-bolivia",
     "name": "Tigo Sports (Bolivia)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png",
@@ -18477,7 +18645,7 @@
     "language": "English",
     "tvgId": "tigo-sports",
     "isHls": true,
-    "status": "online",
+    "status": "unstable",
     "referrer": "https://www.tigosports.com.py/"
   },
   {
@@ -18503,18 +18671,6 @@
     "tvgId": "tjk-tv",
     "isHls": true,
     "status": "online"
-  },
-  {
-    "id": "sv-tnt-sports",
-    "name": "TNT Sports",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png",
-    "url": "http://205.235.6.29:8000/play/a0xa/index.m3u8",
-    "category": "sports",
-    "country": "BD",
-    "language": "Bangla",
-    "tvgId": "tnt-sports",
-    "isHls": true,
-    "status": "unstable"
   },
   {
     "id": "sv-tnt-sports-premium-argentinahd",
@@ -18646,6 +18802,54 @@
     "country": "INTL",
     "language": "English",
     "tvgId": "turkmenistan-sport-not-24-7",
+    "isHls": true,
+    "status": "online"
+  },
+  {
+    "id": "sv-tv4-hockey",
+    "name": "TV4 Hockey",
+    "logo": "https://i.imgur.com/GZ0rLfa.png",
+    "url": "http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_hockey/index.m3u8",
+    "category": "sports",
+    "country": "INTL",
+    "language": "English",
+    "tvgId": "tv4-hockey",
+    "isHls": true,
+    "status": "online"
+  },
+  {
+    "id": "sv-tv4-motor",
+    "name": "TV4 Motor",
+    "logo": "https://i.imgur.com/IWEOuwZ.png",
+    "url": "http://edge02.cdn.omxx.net/live/se/se/unit/tv4_motor/index.m3u8",
+    "category": "sports",
+    "country": "INTL",
+    "language": "English",
+    "tvgId": "tv4-motor",
+    "isHls": true,
+    "status": "online"
+  },
+  {
+    "id": "sv-tv4-sportkanalen",
+    "name": "TV4 Sportkanalen",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/TV4_Sportkanalen_Logo_2023.svg/960px-TV4_Sportkanalen_Logo_2023.svg.png",
+    "url": "http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sportkanalen/index.m3u8",
+    "category": "sports",
+    "country": "INTL",
+    "language": "English",
+    "tvgId": "tv4-sportkanalen",
+    "isHls": true,
+    "status": "online"
+  },
+  {
+    "id": "sv-tv4-tennis",
+    "name": "TV4 Tennis",
+    "logo": "https://i.imgur.com/ZW4rCG1.png",
+    "url": "http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8",
+    "category": "sports",
+    "country": "INTL",
+    "language": "English",
+    "tvgId": "tv4-tennis",
     "isHls": true,
     "status": "online"
   },
@@ -18875,7 +19079,7 @@
     "language": "English",
     "tvgId": "vtv6",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-vtv-plus",
@@ -18887,7 +19091,7 @@
     "language": "English",
     "tvgId": "vtv-plus",
     "isHls": true,
-    "status": "unstable"
+    "status": "online"
   },
   {
     "id": "sv-w-sport",
@@ -19010,6 +19214,18 @@
     "status": "online"
   },
   {
+    "id": "sv-zona-dazn",
+    "name": "Zona DAZN",
+    "logo": "https://i.imgur.com/Jop3Vip.png",
+    "url": "http://edge02.cdn.omxx.net/live/it/it/dazn/dazn-1/index.m3u8",
+    "category": "sports",
+    "country": "INTL",
+    "language": "English",
+    "tvgId": "zona-dazn",
+    "isHls": true,
+    "status": "online"
+  },
+  {
     "id": "sv-al-jazeera-2",
     "name": "Al Jazeera 2",
     "logo": "https://i.imgur.com/miq8O1Q.png",
@@ -19118,18 +19334,6 @@
     "status": "online"
   },
   {
-    "id": "sv-btv-news",
-    "name": "BTV News",
-    "logo": "https://i.imgur.com/sUHiRj3.png",
-    "url": "https://live.krongkhmernews.com.kh/livebayontv/btvhd.stream/playlist.m3u8",
-    "category": "news",
-    "country": "BD",
-    "language": "Bangla",
-    "tvgId": "btv-news",
-    "isHls": true,
-    "status": "unstable"
-  },
-  {
     "id": "sv-channel-24-ukraine",
     "name": "Channel 24 (Ukraine)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/24_Group_Ukraine_04.png/960px-24_Group_Ukraine_04.png",
@@ -19152,18 +19356,6 @@
     "tvgId": "crtv-news",
     "isHls": true,
     "status": "online"
-  },
-  {
-    "id": "sv-mrtv-news",
-    "name": "MRTV News",
-    "logo": "https://i.imgur.com/5eK8Bc4.png",
-    "url": "https://mrtvott.com/cache/MRTV-NEWS-HD/master.m3u8",
-    "category": "news",
-    "country": "BD",
-    "language": "Bangla",
-    "tvgId": "mrtv-news",
-    "isHls": true,
-    "status": "unstable"
   },
   {
     "id": "sv-nhk-world-japan",
@@ -20654,18 +20846,6 @@
     "status": "online"
   },
   {
-    "id": "sv-mrtv-farmer",
-    "name": "MRTV Farmer",
-    "logo": "https://i.imgur.com/f4PWvrW.jpg",
-    "url": "https://mrtvott.com/cache/MRTV-FARMER/master.m3u8",
-    "category": "entertainment",
-    "country": "BD",
-    "language": "Bangla",
-    "tvgId": "mrtv-farmer",
-    "isHls": true,
-    "status": "unstable"
-  },
-  {
     "id": "sv-national-geographic-czech-republic",
     "name": "National Geographic (Czech Republic)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
@@ -20965,18 +21145,6 @@
     "tvgId": "lokale-omroep-zeewolde",
     "isHls": true,
     "status": "online"
-  },
-  {
-    "id": "sv-mrtv",
-    "name": "MRTV",
-    "logo": "https://i.imgur.com/uyv7oJH.png",
-    "url": "https://mrtvott.com/cache/MRTV-HD/master.m3u8",
-    "category": "entertainment",
-    "country": "BD",
-    "language": "Bangla",
-    "tvgId": "mrtv",
-    "isHls": true,
-    "status": "unstable"
   },
   {
     "id": "sv-nbc-kntv",
@@ -21425,6 +21593,18 @@
     "status": "unstable"
   },
   {
+    "id": "sv-suspilne-donbas",
+    "name": "Suspilne. Donbas",
+    "logo": "https://i.imgur.com/GPXrpJC.png",
+    "url": "http://138.201.201.47/playlist.php?id=suspilne-donbas",
+    "category": "sports",
+    "country": "INTL",
+    "language": "English",
+    "tvgId": "suspilne-donbas",
+    "isHls": true,
+    "status": "online"
+  },
+  {
     "id": "sv-tap-tv-channel-24",
     "name": "TAP TV Channel 24",
     "logo": "https://i.imgur.com/5mhYHtD.png",
@@ -21522,18 +21702,6 @@
     "tvgId": "rtv-bn",
     "isHls": true,
     "status": "online"
-  },
-  {
-    "id": "sv-rtv-ze",
-    "name": "RTV ZE Ⓢ",
-    "logo": "https://i.imgur.com/TKUaflB.png",
-    "url": "https://stream.rtvze.ba/live/123/123.m3u8",
-    "category": "entertainment",
-    "country": "BD",
-    "language": "Bangla",
-    "tvgId": "rtv-ze",
-    "isHls": true,
-    "status": "unstable"
   },
   {
     "id": "sv-ntv",
@@ -22102,25 +22270,25 @@
   },
   {
     "id": "sv-t-sports-hd-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5",
-    "name": "T Sports HD (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5)",
+    "name": "T Sports HD (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5) (5)",
     "logo": "https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg",
     "url": "http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/130714.ts",
     "category": "sports",
     "country": "BD",
     "language": "Bangla",
-    "tvgId": "t-sports-hd-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5",
+    "tvgId": "t-sports-hd-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5-5",
     "isHls": true,
     "status": "online"
   },
   {
     "id": "sv-t-sports-hd-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9",
-    "name": "T Sports HD (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9)",
+    "name": "T Sports HD (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9) (9)",
     "logo": "https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg",
     "url": "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/130714.ts",
     "category": "sports",
     "country": "BD",
     "language": "Bangla",
-    "tvgId": "t-sports-hd-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9",
+    "tvgId": "t-sports-hd-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9-9",
     "isHls": true,
     "status": "online"
   },
@@ -22185,18 +22353,6 @@
     "status": "online"
   },
   {
-    "id": "sv-talk-sport",
-    "name": "Talk Sport",
-    "logo": "https://s3.aynaott.com/storage/5128cd32518d5a9ba7a37e21947fd8fd",
-    "url": "https://tvsen6.aynaott.com/talkSPORT/index.m3u8?e=1784102522&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=a3506be66a1595e3d3572c6fc3547dc7",
-    "category": "sports",
-    "country": "INTL",
-    "language": "English",
-    "tvgId": "talk-sport",
-    "isHls": true,
-    "status": "unstable"
-  },
-  {
     "id": "sv-speed-sports-1",
     "name": "speed sports 1",
     "logo": "https://s3.aynaott.com/storage/06f5b193bfa4d31310ee934eb3c2222e",
@@ -22221,18 +22377,6 @@
     "status": "online"
   },
   {
-    "id": "sv-espn",
-    "name": "Espn",
-    "logo": "https://s3.aynaott.com/storage/b46df1959322aa48d270a6b163234c76",
-    "url": "https://tvsen5.aynaott.com/espn/index.m3u8?e=1784102528&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d701f3665e12964090ddd656a9a89c29",
-    "category": "sports",
-    "country": "INTL",
-    "language": "English",
-    "tvgId": "espn",
-    "isHls": true,
-    "status": "unstable"
-  },
-  {
     "id": "sv-nhk-world",
     "name": "NHK World",
     "logo": "https://s3.aynaott.com/storage/d969a37a7e1bbd49449ae092d34f0549",
@@ -22254,7 +22398,7 @@
     "language": "Hindi",
     "tvgId": "republic-tv-bharat",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-nicktoons",
@@ -22279,18 +22423,6 @@
     "tvgId": "nickjr",
     "isHls": true,
     "status": "online"
-  },
-  {
-    "id": "sv-discovery-family",
-    "name": "Discovery Family",
-    "logo": "https://s3.aynaott.com/storage/3f7983c0bc7cacd206dd195a2eff6b10",
-    "url": "https://tvsen5.aynaott.com/discoveryfamily/index.m3u8?e=1784102581&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=7551ec4daacd3d773ab2a992615f1f6c",
-    "category": "kids",
-    "country": "INTL",
-    "language": "English",
-    "tvgId": "discovery-family",
-    "isHls": true,
-    "status": "unstable"
   },
   {
     "id": "sv-hindi-movie-classic-24",
@@ -22373,18 +22505,6 @@
     "country": "BD",
     "language": "Bangla",
     "tvgId": "smctv-channel-24",
-    "isHls": true,
-    "status": "online"
-  },
-  {
-    "id": "sv-ntv-cambodia",
-    "name": "NTV (Cambodia)",
-    "logo": "https://i.imgur.com/SoBhuIb.png",
-    "url": "http://43.252.18.195:5080/LiveApp/streams/ntvhd.m3u8",
-    "category": "entertainment",
-    "country": "BD",
-    "language": "Bangla",
-    "tvgId": "ntv-cambodia",
     "isHls": true,
     "status": "online"
   },
@@ -22953,18 +23073,6 @@
     "status": "online"
   },
   {
-    "id": "sv-mrtv-nrc",
-    "name": "MRTV NRC",
-    "logo": "https://i.imgur.com/5aLFslk.jpg",
-    "url": "https://mrtvott.com/cache/MRTV-NRC-HD/master.m3u8",
-    "category": "entertainment",
-    "country": "BD",
-    "language": "Bangla",
-    "tvgId": "mrtv-nrc",
-    "isHls": true,
-    "status": "unstable"
-  },
-  {
     "id": "sv-rtv-1-netherlands",
     "name": "RTV 1 (Netherlands)",
     "logo": "https://i.imgur.com/lRCsPWT.png",
@@ -23181,6 +23289,18 @@
     "status": "online"
   },
   {
+    "id": "sv-ntv-sledstviye-veli-geo-blocked",
+    "name": "NTV Sledstviye veli[Geo-blocked]",
+    "logo": "https://image.tmdb.org/t/p/original/qGCnptpQ9slUAoZ7e5y1Dk4TtjJ.png",
+    "url": "https://mhd116.iptv2022.com/x/t4hRFz1R89Q6kjp3CL3WVQ,1792610109/streaming/sledstvie_veli_hd/324/1/index.m3u8",
+    "category": "entertainment",
+    "country": "BD",
+    "language": "Bangla",
+    "tvgId": "ntv-sledstviye-veli-geo-blocked",
+    "isHls": true,
+    "status": "online"
+  },
+  {
     "id": "sv-ntv-style",
     "name": "NTV Style",
     "logo": "https://i.imgur.com/rX6K6qT.png",
@@ -23334,7 +23454,7 @@
     "language": "Japanese",
     "tvgId": "nhk-g-hd-primehome",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-nhk-e-hd-primehome",
@@ -23347,6 +23467,18 @@
     "tvgId": "nhk-e-hd-primehome",
     "isHls": true,
     "status": "unstable"
+  },
+  {
+    "id": "sv-ntv-hd-primehome",
+    "name": "NTV HD (Primehome)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Nippon_TV_logo_2014.svg/2560px-Nippon_TV_logo_2014.svg.png",
+    "url": "https://proxyv2.utako.moe/ph.php?&isp=1&id=hdgd03",
+    "category": "entertainment",
+    "country": "BD",
+    "language": "Bangla",
+    "tvgId": "ntv-hd-primehome",
+    "isHls": true,
+    "status": "online"
   },
   {
     "id": "sv-tv-tokyo-hd-primehome",
@@ -23370,7 +23502,7 @@
     "language": "Japanese",
     "tvgId": "tv-asahi-nsfw-primehome",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-nhk-g-osaka-primehome",
@@ -23382,7 +23514,7 @@
     "language": "Japanese",
     "tvgId": "nhk-g-osaka-primehome",
     "isHls": true,
-    "status": "unstable"
+    "status": "online"
   },
   {
     "id": "sv-animax",
@@ -23393,6 +23525,18 @@
     "country": "JP",
     "language": "Japanese",
     "tvgId": "animax",
+    "isHls": true,
+    "status": "online"
+  },
+  {
+    "id": "sv-nhk-bs-primehome",
+    "name": "NHK BS (Primehome)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/6/6c/NHK_BS.png",
+    "url": "https://proxyv2.utako.moe/ph.php?&isp=1&id=bs11",
+    "category": "entertainment",
+    "country": "JP",
+    "language": "Japanese",
+    "tvgId": "nhk-bs-primehome",
     "isHls": true,
     "status": "online"
   },
@@ -23418,19 +23562,19 @@
     "language": "Japanese",
     "tvgId": "bs-tv-tokyo-primehome",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
-    "id": "sv-nhk-bs4k-primehome",
-    "name": "NHK BS4K (Primehome)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/NHK_BSP4K_2023_logo.svg/1920px-NHK_BSP4K_2023_logo.svg.png",
-    "url": "https://proxyv2.utako.moe/ph.php?&isp=1&id=bs01",
-    "category": "entertainment",
-    "country": "JP",
-    "language": "Japanese",
-    "tvgId": "nhk-bs4k-primehome",
+    "id": "sv-jsport-1-primehome",
+    "name": "JSport 1 (Primehome)",
+    "logo": "https://www.starcat.co.jp/ch/upload/channel/69/jsports1_logo.jpg",
+    "url": "https://proxyv2.utako.moe/ph.php?&isp=1&id=bs18",
+    "category": "sports",
+    "country": "INTL",
+    "language": "English",
+    "tvgId": "jsport-1-primehome",
     "isHls": true,
-    "status": "unstable"
+    "status": "online"
   },
   {
     "id": "sv-jsport-2-primehome",
@@ -23442,7 +23586,19 @@
     "language": "English",
     "tvgId": "jsport-2-primehome",
     "isHls": true,
-    "status": "unstable"
+    "status": "online"
+  },
+  {
+    "id": "sv-jsport-3-primehome",
+    "name": "JSport 3 (Primehome)",
+    "logo": "https://www.starcat.co.jp/ch/upload/channel/71/jsports3_logo.jpg",
+    "url": "https://proxyv2.utako.moe/ph.php?&isp=1&id=bs21",
+    "category": "sports",
+    "country": "INTL",
+    "language": "English",
+    "tvgId": "jsport-3-primehome",
+    "isHls": true,
+    "status": "online"
   },
   {
     "id": "sv-animax-primehome",
@@ -23453,6 +23609,18 @@
     "country": "JP",
     "language": "Japanese",
     "tvgId": "animax-primehome",
+    "isHls": true,
+    "status": "unstable"
+  },
+  {
+    "id": "sv-disney-channel-primehome",
+    "name": "Disney Channel (Primehome)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/2019_Disney_Channel_logo.svg/250px-2019_Disney_Channel_logo.svg.png",
+    "url": "https://proxyv2.utako.moe/ph.php?&isp=1&id=bs24",
+    "category": "kids",
+    "country": "INTL",
+    "language": "English",
+    "tvgId": "disney-channel-primehome",
     "isHls": true,
     "status": "online"
   },
@@ -23478,7 +23646,31 @@
     "language": "English",
     "tvgId": "gaora-sports-primehome",
     "isHls": true,
-    "status": "unstable"
+    "status": "online"
+  },
+  {
+    "id": "sv-music-japan-tv-primehome",
+    "name": "Music Japan TV (Primehome)",
+    "logo": "https://www.lyngsat.com/logo/tv/mm/music_japan_tv.png",
+    "url": "https://proxyv2.utako.moe/ph.php?&isp=1&id=cs06",
+    "category": "music",
+    "country": "JP",
+    "language": "Japanese",
+    "tvgId": "music-japan-tv-primehome",
+    "isHls": true,
+    "status": "online"
+  },
+  {
+    "id": "sv-kids-staton-tv-primehome",
+    "name": "Kids Staton TV (Primehome)",
+    "logo": "https://www.lyngsat-logo.com/logo/tv/kk/kidsstation.png",
+    "url": "https://proxyv2.utako.moe/ph.php?&isp=1&id=cs07",
+    "category": "kids",
+    "country": "INTL",
+    "language": "English",
+    "tvgId": "kids-staton-tv-primehome",
+    "isHls": true,
+    "status": "online"
   },
   {
     "id": "sv-cartoon-network-primehome",
@@ -23489,6 +23681,18 @@
     "country": "INTL",
     "language": "English",
     "tvgId": "cartoon-network-primehome",
+    "isHls": true,
+    "status": "online"
+  },
+  {
+    "id": "sv-disney-junior-primehome",
+    "name": "Disney Junior (Primehome)",
+    "logo": "https://www.lyngsat-logo.com/logo/tv/dd/disney_junior_us.png",
+    "url": "https://proxyv2.utako.moe/ph.php?&isp=1&id=cs23",
+    "category": "kids",
+    "country": "INTL",
+    "language": "English",
+    "tvgId": "disney-junior-primehome",
     "isHls": true,
     "status": "online"
   },
@@ -23970,7 +24174,7 @@
     "language": "English",
     "tvgId": "baby-einstein",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-bein-sports-xtra-en-espa-ol",
@@ -23982,7 +24186,7 @@
     "language": "English",
     "tvgId": "bein-sports-xtra-en-espa-ol",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-cowboy-sports",
@@ -23994,7 +24198,7 @@
     "language": "English",
     "tvgId": "cowboy-sports",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-filmrise-kids",
@@ -24006,7 +24210,7 @@
     "language": "English",
     "tvgId": "filmrise-kids",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-hbcugo-sports",
@@ -24018,7 +24222,7 @@
     "language": "English",
     "tvgId": "hbcugo-sports",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-kidsflix",
@@ -24030,7 +24234,7 @@
     "language": "English",
     "tvgId": "kidsflix",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-locked-on-college-sports",
@@ -24042,7 +24246,7 @@
     "language": "English",
     "tvgId": "locked-on-college-sports",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-locked-on-nba",
@@ -24054,7 +24258,7 @@
     "language": "English",
     "tvgId": "locked-on-nba",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-locked-on-nfl",
@@ -24066,7 +24270,7 @@
     "language": "English",
     "tvgId": "locked-on-nfl",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-locked-on-sports-today",
@@ -24078,7 +24282,7 @@
     "language": "English",
     "tvgId": "locked-on-sports-today",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-magellantv-wildest",
@@ -24090,7 +24294,7 @@
     "language": "Bangla",
     "tvgId": "magellantv-wildest",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-msg-sportszone",
@@ -24102,7 +24306,7 @@
     "language": "English",
     "tvgId": "msg-sportszone",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-scripps-sports-network",
@@ -24114,7 +24318,7 @@
     "language": "English",
     "tvgId": "scripps-sports-network",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-slvr-sports-and-entertainment-slvr",
@@ -24126,7 +24330,7 @@
     "language": "English",
     "tvgId": "slvr-sports-and-entertainment-slvr",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-sony-one-action-hits",
@@ -24282,7 +24486,7 @@
     "language": "English",
     "tvgId": "speed-sport-1",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-sports-illustrated-tv",
@@ -24294,7 +24498,7 @@
     "language": "English",
     "tvgId": "sports-illustrated-tv",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-swerve-women-s-sports",
@@ -24306,7 +24510,7 @@
     "language": "English",
     "tvgId": "swerve-women-s-sports",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-the-kids-in-the-hall",
@@ -24318,7 +24522,7 @@
     "language": "English",
     "tvgId": "the-kids-in-the-hall",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-yahoo-sports-network",
@@ -24330,7 +24534,7 @@
     "language": "English",
     "tvgId": "yahoo-sports-network",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-the-nba-channel",
@@ -24402,7 +24606,7 @@
     "language": "English",
     "tvgId": "swerve-women-s-sports",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-paw-patrol-holiday-fireplace",
@@ -25470,7 +25674,7 @@
     "language": "English",
     "tvgId": "mlb-channel",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-pfl",
@@ -25518,7 +25722,7 @@
     "language": "English",
     "tvgId": "unbeaten-sports-channel",
     "isHls": true,
-    "status": "unstable"
+    "status": "online"
   },
   {
     "id": "sv-big-12-studios",
@@ -25542,7 +25746,7 @@
     "language": "English",
     "tvgId": "motoamerica-tv",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-hagerty",
@@ -26577,18 +26781,6 @@
     "status": "online"
   },
   {
-    "id": "sv-t2",
-    "name": "T2",
-    "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC600001QL_20261216T225842SQUARE.png",
-    "url": "https://jmp2.uk/stvp-USBC600001QL",
-    "category": "sports",
-    "country": "INTL",
-    "language": "English",
-    "tvgId": "t2",
-    "isHls": true,
-    "status": "online"
-  },
-  {
     "id": "sv-roku-sports-channel",
     "name": "Roku Sports Channel",
     "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4500005Z1_20260811T043555SQUARE.png",
@@ -26609,6 +26801,18 @@
     "country": "INTL",
     "language": "English",
     "tvgId": "pac-12-channel",
+    "isHls": true,
+    "status": "online"
+  },
+  {
+    "id": "sv-t2",
+    "name": "T2",
+    "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC600001QL_20261218T191751SQUARE.png",
+    "url": "https://jmp2.uk/stvp-USBC600001QL",
+    "category": "sports",
+    "country": "INTL",
+    "language": "English",
+    "tvgId": "t2",
     "isHls": true,
     "status": "online"
   },
@@ -26916,7 +27120,7 @@
     "id": "sv-field-stream-tv",
     "name": "Field & Stream TV",
     "logo": "https://image.xumo.com/v1/channels/channel/99991374/168x168.png?type=color_onBlack",
-    "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99991374/hls/playlist.m3u8?ads.xumo_channelId=99991374&ads._fw_ifa_type=&ads._fw_did=b24a0aa6-13d5-4dd1-b918-3134980fa284&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=ObsessionMediaOutdoorAmerica&ads.csid=xumo_web_ObsessionMediaOutdoorAmerica_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_rating=&ads.xumo_contentId=1096&ads.xumo_contentName=ObsessionMediaOutdoorAmerica&ads.xumo_providerId=1096&ads.xumo_providerName=ObsessionMediaOutdoorAmerica&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991374&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=",
+    "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99991374/hls/playlist.m3u8?ads.xumo_channelId=99991374&ads._fw_ifa_type=&ads._fw_did=41d0e34e-b90b-446c-b3cb-a86e148cc7ac&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=ObsessionMediaOutdoorAmerica&ads.csid=xumo_web_ObsessionMediaOutdoorAmerica_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_rating=&ads.xumo_contentId=1096&ads.xumo_contentName=ObsessionMediaOutdoorAmerica&ads.xumo_providerId=1096&ads.xumo_providerName=ObsessionMediaOutdoorAmerica&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991374&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=",
     "category": "sports",
     "country": "INTL",
     "language": "English",
@@ -26928,7 +27132,7 @@
     "id": "sv-tennischannel-2",
     "name": "TennisChannel 2",
     "logo": "https://image.xumo.com/v1/channels/channel/99951389/168x168.png?type=color_onBlack",
-    "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99951389/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951389&ads.xumo_streamId=99951389&ads.channelId=99951389&ads.channelName=SinclairTennisChannelT2&ads.caid=SinclairTennisChannelT2&ads.csid=xumo_web_SinclairTennisChannelT2_ssai&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4197&ads.xumo_contentName=SinclairTennisChannelT2&ads.xumo_providerId=4197&ads.xumo_providerName=SinclairTennisChannelT2&ads.asnw=&ads.xumo_channelName=SinclairTennisChannelT2&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=ef69984c-52b3-4c1a-9e66-12223434fa56&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo",
+    "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99951389/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951389&ads.xumo_streamId=99951389&ads.channelId=99951389&ads.channelName=SinclairTennisChannelT2&ads.caid=SinclairTennisChannelT2&ads.csid=xumo_web_SinclairTennisChannelT2_ssai&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4197&ads.xumo_contentName=SinclairTennisChannelT2&ads.xumo_providerId=4197&ads.xumo_providerName=SinclairTennisChannelT2&ads.asnw=&ads.xumo_channelName=SinclairTennisChannelT2&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=e0849d18-112b-43dd-856e-608e5eef4e8e&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo",
     "category": "sports",
     "country": "INTL",
     "language": "English",
@@ -26940,7 +27144,7 @@
     "id": "sv-one-championship",
     "name": "ONE Championship",
     "logo": "https://image.xumo.com/v1/channels/channel/99951530/168x168.png?type=color_onBlack",
-    "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99951530/hls/master.m3u8?ads.xumo_channelId=99951530&ads.xumo_streamId=99951530&ads.channelId=99951530&ads.channelName=C15OneChampionship_us&ads.caid=C15OneChampionship&ads.csid=xumo_web_C15OneChampionship_ssai&ads.genre=Sport,Sports,SC&ads._fw_content_genre=Sport,Sports,SC&ads._fw_coppa=0&ads.xumo_contentId=4403&ads.xumo_contentName=C15OneChampionship&ads.xumo_providerId=4403&ads.xumo_providerName=C15OneChampionship&ads._fw_ifa_type=&ads._fw_did=0be707c3-a3ee-4132-a628-400108cb8f64&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=XumoPlay",
+    "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99951530/hls/master.m3u8?ads.xumo_channelId=99951530&ads.xumo_streamId=99951530&ads.channelId=99951530&ads.channelName=C15OneChampionship_us&ads.caid=C15OneChampionship&ads.csid=xumo_web_C15OneChampionship_ssai&ads.genre=Sport,Sports,SC&ads._fw_content_genre=Sport,Sports,SC&ads._fw_coppa=0&ads.xumo_contentId=4403&ads.xumo_contentName=C15OneChampionship&ads.xumo_providerId=4403&ads.xumo_providerName=C15OneChampionship&ads._fw_ifa_type=&ads._fw_did=53b966d6-8ee2-4c9d-a91a-bb43a588bee8&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=XumoPlay",
     "category": "sports",
     "country": "INTL",
     "language": "English",
@@ -26952,7 +27156,7 @@
     "id": "sv-goldentv",
     "name": "GoldenTV",
     "logo": "https://image.xumo.com/v1/channels/channel/99951493/168x168.png?type=color_onBlack",
-    "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99951493/hls/GOLDENTV_SCTE.m3u8?includeAssetTags=true&ads.xumo_channelId=99951493&ads.xumo_streamId=99951493&ads.channelId=99951493&ads.channelName=TripleBGoldenTV&ads.caid=TripleBGoldenTV&ads.csid=xumo_web_TripleBGoldenTV_ssai&ads.genre=ArtsEntertainment,Television,Multicultural&ads._fw_content_genre=ArtsEntertainment,Television,Multicultural&ads._fw_coppa=0&ads.xumo_contentId=4338&ads.xumo_contentName=TripleBGoldenTV&ads.xumo_providerId=4338&ads.xumo_providerName=TripleBGoldenTV&ads.asnw=&ads.xumo_channelName=TripleBGoldenTV&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=4995c305-1774-4697-827f-10a36d0464cf&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo",
+    "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99951493/hls/GOLDENTV_SCTE.m3u8?includeAssetTags=true&ads.xumo_channelId=99951493&ads.xumo_streamId=99951493&ads.channelId=99951493&ads.channelName=TripleBGoldenTV&ads.caid=TripleBGoldenTV&ads.csid=xumo_web_TripleBGoldenTV_ssai&ads.genre=ArtsEntertainment,Television,Multicultural&ads._fw_content_genre=ArtsEntertainment,Television,Multicultural&ads._fw_coppa=0&ads.xumo_contentId=4338&ads.xumo_contentName=TripleBGoldenTV&ads.xumo_providerId=4338&ads.xumo_providerName=TripleBGoldenTV&ads.asnw=&ads.xumo_channelName=TripleBGoldenTV&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=d78c1a70-747e-485f-ad9c-c4eb9d3f8fb3&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo",
     "category": "entertainment",
     "country": "BD",
     "language": "Bangla",
@@ -26964,7 +27168,7 @@
     "id": "sv-gaithertv-fast",
     "name": "GaitherTV FAST",
     "logo": "https://image.xumo.com/v1/channels/channel/99951524/168x168.png?type=color_onBlack",
-    "url": "https://live-content.xumo.com/4397/content/XM0KLQHFPU6XF7/29499983/master.m3u8",
+    "url": "https://live-content.xumo.com/4397/content/XM0DF1RMYQVBGV/28786659/master.m3u8",
     "category": "religious",
     "country": "BD",
     "language": "Bangla",
@@ -26976,7 +27180,7 @@
     "id": "sv-daystartv",
     "name": "DaystarTV",
     "logo": "https://image.xumo.com/v1/channels/channel/99951592/168x168.png?type=color_onBlack",
-    "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99951592/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951592&ads.xumo_streamId=99951592&ads.channelId=99951592&ads.channelName=WordofGodFellowshipDaystarTV&ads.caid=WordofGodFellowshipDaystarTV&ads.csid=xumo_web_WordofGodFellowshipDaystarTV_ssai&ads.genre=Religion,Religious,Faith,Spirituality,D&ads._fw_content_genre=Religion,Religious,Faith,Spirituality,D&ads._fw_coppa=0&ads.xumo_contentId=4533&ads.xumo_contentName=WordofGodFellowshipDaystarTV&ads.xumo_providerId=4533&ads.xumo_providerName=WordofGodFellowshipDaystarTV&ads.asnw=&ads.xumo_channelName=WordofGodFellowshipDaystarTV&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=26cdda1f-db71-4cd2-8374-2b3a0a0364a8&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo",
+    "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99951592/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951592&ads.xumo_streamId=99951592&ads.channelId=99951592&ads.channelName=WordofGodFellowshipDaystarTV&ads.caid=WordofGodFellowshipDaystarTV&ads.csid=xumo_web_WordofGodFellowshipDaystarTV_ssai&ads.genre=Religion,Religious,Faith,Spirituality,D&ads._fw_content_genre=Religion,Religious,Faith,Spirituality,D&ads._fw_coppa=0&ads.xumo_contentId=4533&ads.xumo_contentName=WordofGodFellowshipDaystarTV&ads.xumo_providerId=4533&ads.xumo_providerName=WordofGodFellowshipDaystarTV&ads.asnw=&ads.xumo_channelName=WordofGodFellowshipDaystarTV&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=3cd8c327-ea7b-41fd-9643-af756be97f6e&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo",
     "category": "religious",
     "country": "BD",
     "language": "Bangla",
@@ -26988,7 +27192,7 @@
     "id": "sv-xumo-free-kids-tv",
     "name": "Xumo Free Kids TV",
     "logo": "https://image.xumo.com/v1/channels/channel/99991107/168x168.png?type=color_onBlack",
-    "url": "https://live-content.xumo.com/3981/content/XM0T9BO54M7DCI/25680300/master.m3u8",
+    "url": "https://live-content.xumo.com/1854/content/XM0WZLN0UTMUO1/26765733/master.m3u8",
     "category": "kids",
     "country": "INTL",
     "language": "English",
@@ -27000,7 +27204,7 @@
     "id": "sv-rainbow-rangers",
     "name": "Rainbow Rangers",
     "logo": "https://image.xumo.com/v1/channels/channel/99991283/168x168.png?type=color_onBlack",
-    "url": "https://live-content.xumo.com/213/content/XM0PAFXO5VRTGP/26146112/master.m3u8",
+    "url": "https://live-content.xumo.com/213/content/XM0BBVHEA8IRH0/26145848/master.m3u8",
     "category": "kids",
     "country": "INTL",
     "language": "English",
@@ -27012,7 +27216,7 @@
     "id": "sv-sensical-jr",
     "name": "Sensical Jr.",
     "logo": "https://image.xumo.com/v1/channels/channel/99951280/168x168.png?type=color_onBlack",
-    "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99951280/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951280&ads.xumo_streamId=99951280&ads.channelId=99951280&ads.channelName=CommonSenseNetworksSensicalJr&ads.caid=CommonSenseNetworksSensicalJr&ads.csid=xumo_web_CommonSenseNetworksSensicalJr_ssai&ads.genre=Entertainment&ads._fw_content_genre=Entertainment&ads._fw_coppa=1&ads.xumo_contentId=3979&ads.xumo_contentName=CommonSenseNetworksSensicalJr&ads.xumo_providerId=3979&ads.xumo_providerName=CommonSenseNetworksSensicalJr&ads.asnw=&ads.xumo_channelName=CommonSenseNetworksSensicalJr&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=71a58859-3a61-4261-95c1-c76e80e27669&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo",
+    "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99951280/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951280&ads.xumo_streamId=99951280&ads.channelId=99951280&ads.channelName=CommonSenseNetworksSensicalJr&ads.caid=CommonSenseNetworksSensicalJr&ads.csid=xumo_web_CommonSenseNetworksSensicalJr_ssai&ads.genre=Entertainment&ads._fw_content_genre=Entertainment&ads._fw_coppa=1&ads.xumo_contentId=3979&ads.xumo_contentName=CommonSenseNetworksSensicalJr&ads.xumo_providerId=3979&ads.xumo_providerName=CommonSenseNetworksSensicalJr&ads.asnw=&ads.xumo_channelName=CommonSenseNetworksSensicalJr&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=bf8592c9-9afa-4bbb-ba6b-2a9755fc7bd6&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo",
     "category": "kids",
     "country": "INTL",
     "language": "English",
@@ -27057,18 +27261,6 @@
     "status": "online"
   },
   {
-    "id": "sv-tigo-sports",
-    "name": "Tigo Sports",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png",
-    "url": "http://186.33.57.100:8000/play/a1vl/index.m3u8",
-    "category": "sports",
-    "country": "INTL",
-    "language": "English",
-    "tvgId": "tigo-sports",
-    "isHls": true,
-    "status": "online"
-  },
-  {
     "id": "sv-sony-movies",
     "name": "Sony Movies",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png",
@@ -27081,16 +27273,16 @@
     "status": "online"
   },
   {
-    "id": "sv-belarus-5",
-    "name": "Belarus-5",
-    "logo": "https://i.imgur.com/NJsRFud.png",
-    "url": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5int.smil/playlist.m3u8",
+    "id": "sv-golf",
+    "name": "Golf +",
+    "logo": "https://i.imgur.com/WHnddkg.png",
+    "url": "http://tv.streambox.fr/live/testlivestream/testlivestream/49.m3u8",
     "category": "sports",
     "country": "INTL",
     "language": "English",
-    "tvgId": "belarus-5",
+    "tvgId": "golf",
     "isHls": true,
-    "status": "online"
+    "status": "unstable"
   },
   {
     "id": "sv-rtv-rijnstreek-tv",
@@ -27105,62 +27297,14 @@
     "status": "online"
   },
   {
-    "id": "sv-cbeebies",
-    "name": "CBeebies",
-    "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/1/16/CBeebies.svg/960px-CBeebies.svg.png",
-    "url": "https://gist.githubusercontent.com/xykt-fix/e01ce187bbad74d0a0c5a86e0fc1b885/raw/eb00491161b819c2321733e929a27aeb2972b416/cbeeb-stream.m3u8",
-    "category": "kids",
-    "country": "INTL",
-    "language": "English",
-    "tvgId": "cbeebies",
-    "isHls": true,
-    "status": "online"
-  },
-  {
-    "id": "sv-artv",
-    "name": "ARTV",
-    "logo": "https://i.imgur.com/y00t9hr.png",
-    "url": "https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/playlist.m3u8",
-    "category": "entertainment",
-    "country": "BD",
-    "language": "Bangla",
-    "tvgId": "artv",
-    "isHls": true,
-    "status": "unstable"
-  },
-  {
-    "id": "sv-antenaplay-events",
-    "name": "AntenaPlay Events",
+    "id": "sv-antenaplay-events-576i",
+    "name": "AntenaPlay Events (576i)",
     "logo": "https://static.wikia.nocookie.net/logopedia/images/8/87/Antena_Play_symbol_white_2022.svg/revision/latest/scale-to-width-down/1000?cb=20251128201145",
-    "url": "https://live77cdn2.antenaplay.ro/live2_sdi09/live2_sdi09_2600k.m3u8",
+    "url": "https://live77cdn2.antenaplay.ro/live2_sport07/live2_sport07_3500k.m3u8",
     "category": "sports",
     "country": "INTL",
     "language": "English",
-    "tvgId": "antenaplay-events",
-    "isHls": true,
-    "status": "online"
-  },
-  {
-    "id": "sv-tvr-sport-1080i",
-    "name": "TVR Sport (1080i)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/TVR_Sport_Logo_2023.svg/960px-TVR_Sport_Logo_2023.svg.png",
-    "url": "https://hls01ns.antenaplay.ro/hls/tvr-sport-hd/index.m3u8",
-    "category": "sports",
-    "country": "INTL",
-    "language": "English",
-    "tvgId": "tvr-sport-1080i",
-    "isHls": true,
-    "status": "online"
-  },
-  {
-    "id": "sv-ntv-sledstviye-veli",
-    "name": "NTV Sledstviye veli",
-    "logo": "https://image.tmdb.org/t/p/original/qGCnptpQ9slUAoZ7e5y1Dk4TtjJ.png",
-    "url": "https://mhd116.iptv2022.com/x/t4hRFz1R89Q6kjp3CL3WVQ,1792610109/streaming/sledstvie_veli_hd/324/1/index.m3u8",
-    "category": "entertainment",
-    "country": "BD",
-    "language": "Bangla",
-    "tvgId": "ntv-sledstviye-veli",
+    "tvgId": "antenaplay-events-576i",
     "isHls": true,
     "status": "online"
   },
@@ -27213,6 +27357,18 @@
     "status": "online"
   },
   {
+    "id": "sv-cbeebies",
+    "name": "CBeebies",
+    "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/1/16/CBeebies.svg/960px-CBeebies.svg.png",
+    "url": "https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbeebies_hd/mobile_wifi_main_hd_abr_v2.m3u8",
+    "category": "kids",
+    "country": "INTL",
+    "language": "English",
+    "tvgId": "cbeebies",
+    "isHls": true,
+    "status": "unstable"
+  },
+  {
     "id": "sv-disney-junior",
     "name": "Disney Junior",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/960px-2024_Disney_Jr._Logo.svg.png",
@@ -27228,7 +27384,7 @@
     "id": "sv-hgtv-latin-america",
     "name": "HGTV Latin America",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png",
-    "url": "https://cdnbarinas.tvzamora.com/hgtv/index.m3u8",
+    "url": "http://38.250.174.39:8199/play/a02w/index.m3u8",
     "category": "entertainment",
     "country": "BD",
     "language": "Bangla",
@@ -27249,40 +27405,39 @@
     "status": "online"
   },
   {
-    "id": "sv-cartoon-network-western-europe",
-    "name": "Cartoon Network Western Europe",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-    "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F327818589842dbaee1327c",
-    "category": "kids",
+    "id": "sv-dazn-1",
+    "name": "DAZN 1",
+    "logo": "https://i.imgur.com/2Z2EmZF.png",
+    "url": "http://50.7.120.34:8080/DAZN1/index.m3u8",
+    "category": "sports",
     "country": "INTL",
     "language": "English",
-    "tvgId": "cartoon-network-western-europe",
-    "isHls": true,
-    "status": "online"
-  },
-  {
-    "id": "sv-baby",
-    "name": "Baby",
-    "logo": "https://upload.wikimedia.org/wikipedia/he/b/b8/LogoBabyIsrael.png",
-    "url": "https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/baby_new/live.livx/playlist.m3u8",
-    "category": "kids",
-    "country": "INTL",
-    "language": "English",
-    "tvgId": "baby",
+    "tvgId": "dazn-1",
     "isHls": true,
     "status": "unstable"
   },
   {
-    "id": "sv-radio-turrialba-tv-sports",
-    "name": "Radio Turrialba TV Sports",
-    "logo": "https://i.imgur.com/2ZcUXbE.png",
-    "url": "https://sc1.escuela4.com/live/d7316d659b5a77fb8719d49330315886807b02b0.m3u8",
+    "id": "sv-dazn-2",
+    "name": "DAZN 2",
+    "logo": "https://i.imgur.com/OGj3qf5.png",
+    "url": "http://45.142.104.86/stream/15/index.m3u8",
     "category": "sports",
     "country": "INTL",
     "language": "English",
-    "tvgId": "radio-turrialba-tv-sports",
+    "tvgId": "dazn-2",
     "isHls": true,
-    "status": "unstable",
-    "referrer": "https://www.radioturrialba.com/p/radio-turrialba-en-vivo.html"
+    "status": "unstable"
+  },
+  {
+    "id": "sv-kidoo",
+    "name": "KidOO",
+    "logo": "https://digitaltv.prensariozone.com/wp-content/uploads/2022/11/Logo-KidOO.png",
+    "url": "http://15.204.246.24:8080/KidooHD/index.m3u8",
+    "category": "kids",
+    "country": "INTL",
+    "language": "English",
+    "tvgId": "kidoo",
+    "isHls": true,
+    "status": "unstable"
   }
 ]
