@@ -32,6 +32,10 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-m3u-world-4k",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-maasranga-tv",
     "reason": "failed 3+ consecutive checks"
   },
@@ -184,10 +188,6 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-oli-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-om-tv",
     "reason": "failed 3+ consecutive checks"
   },
@@ -276,7 +276,7 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-sun-surya-hd",
+    "id": "sv-srk-tv",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -297,10 +297,6 @@
   },
   {
     "id": "sv-times-now-navbharat-geo-blocked",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-tnp-news",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -640,10 +636,6 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-cbeebies-united-kingdom-geo-blocked",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-clan-internacional",
     "reason": "failed 3+ consecutive checks"
   },
@@ -720,10 +712,6 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-gloob-web-not-24-7",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-golden-eagle-cartoon",
     "reason": "failed 3+ consecutive checks"
   },
@@ -740,10 +728,6 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-jimjam-europe",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-kids-tv",
     "reason": "failed 3+ consecutive checks"
   },
@@ -753,6 +737,10 @@
   },
   {
     "id": "sv-lale",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-logos-tv-kids-not-24-7",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -976,10 +964,6 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-sony-channel-andes",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-yes",
     "reason": "failed 3+ consecutive checks"
   },
@@ -1028,19 +1012,7 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-bein-sports-2-france",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-bein-sports-english-2",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-bek-sports-west",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-belarus-5-hd",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1053,10 +1025,6 @@
   },
   {
     "id": "sv-boks-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-canal-do-inter-not-24-7",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1101,22 +1069,6 @@
   },
   {
     "id": "sv-combate",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-digi-sport-1-hd",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-digi-sport-2-1080i",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-digi-sport-3-hd-1080i",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-digi-sport-4-1080i",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1216,14 +1168,6 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-golf-channel-united-states",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-golf-channel-latin-america",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-hard-knocks-not-24-7",
     "reason": "failed 3+ consecutive checks"
   },
@@ -1241,6 +1185,10 @@
   },
   {
     "id": "sv-ktv-sport",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-ktv-sport-plus",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1284,10 +1232,6 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-match-ultra",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-meridiano-tv",
     "reason": "failed 3+ consecutive checks"
   },
@@ -1301,10 +1245,6 @@
   },
   {
     "id": "sv-multivision-sports-not-24-7",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-okko-futbol",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1404,14 +1344,6 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-sport-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sport-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-sportitalia-24-geo-blocked",
     "reason": "failed 3+ consecutive checks"
   },
@@ -1429,10 +1361,6 @@
   },
   {
     "id": "sv-sportv-3",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sporty-tv",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1460,10 +1388,6 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-tnt-sports-premium-hd",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-tour-spot-tv-not-24-7",
     "reason": "failed 3+ consecutive checks"
   },
@@ -1480,19 +1404,15 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-tvp-sport",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-tvri-sport",
     "reason": "failed 3+ consecutive checks"
   },
   {
     "id": "sv-upl-tv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-usa-network",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-viju-sport",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1548,10 +1468,6 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-sony-movies-latin-america",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-anime-vision",
     "reason": "failed 3+ consecutive checks"
   },
@@ -1569,6 +1485,10 @@
   },
   {
     "id": "sv-lost-cartoon-treasures",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-toon-time",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1604,15 +1524,7 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-hbtv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-ntv-russia",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-ntv-russia-hd",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -1637,6 +1549,14 @@
   },
   {
     "id": "sv-rtvs1",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-suspilne-donbas",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-telefuturo-dominican-republic-not-24-7",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -2152,10 +2072,6 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-bein-sports-usa",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-cbs-sports-network-usa",
     "reason": "failed 3+ consecutive checks"
   },
@@ -2432,23 +2348,11 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-tokyo-mx1-hd-primehome",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-nhk-g-primehome",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-ntv-primehome",
     "reason": "failed 3+ consecutive checks"
   },
   {
     "id": "sv-tv-asahi-nsfw-primehome",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-nhk-g-osaka-primehome",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -2489,10 +2393,6 @@
   },
   {
     "id": "sv-nhk-bs4k-primehome",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-jsport-1-primehome",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -2540,15 +2440,19 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
+    "id": "sv-fuji-tv-next-primehome",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
     "id": "sv-gaora-sports-primehome",
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-music-japan-tv-primehome",
+    "id": "sv-kids-staton-tv-primehome",
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-kids-staton-tv-primehome",
+    "id": "sv-disney-junior-primehome",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -2624,11 +2528,11 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-milb",
+    "id": "sv-mlb-channel",
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-slvr",
+    "id": "sv-milb",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -2656,10 +2560,6 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-bizaartv",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-barney-and-friends",
     "reason": "failed 3+ consecutive checks"
   },
@@ -2669,6 +2569,10 @@
   },
   {
     "id": "sv-tennis-channel-deutschland",
+    "reason": "failed 3+ consecutive checks"
+  },
+  {
+    "id": "sv-dazn-lite",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -2769,10 +2673,6 @@
   },
   {
     "id": "sv-cbs-sports-network-usa-sd",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-cbs-sports-network-usa-hd",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -3876,10 +3776,6 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-nhl",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
     "id": "sv-real-madrid",
     "reason": "failed 3+ consecutive checks"
   },
@@ -3908,7 +3804,7 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-cbeebies",
+    "id": "sv-digi-sport-2-1080i",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -3916,7 +3812,7 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-radio-turrialba-tv-sports",
+    "id": "sv-sporty-tv",
     "reason": "failed 3+ consecutive checks"
   },
   {
@@ -3924,15 +3820,11 @@
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-sky-sports-f1",
+    "id": "sv-okko-futbol",
     "reason": "failed 3+ consecutive checks"
   },
   {
-    "id": "sv-sky-sports-news",
-    "reason": "failed 3+ consecutive checks"
-  },
-  {
-    "id": "sv-sky-sports-nfl",
+    "id": "sv-viju-sport",
     "reason": "failed 3+ consecutive checks"
   }
 ]
