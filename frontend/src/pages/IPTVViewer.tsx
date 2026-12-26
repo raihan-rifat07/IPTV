@@ -1,21 +1,30 @@
 import React, { useState, useEffect, useRef, useCallback, useMemo } from 'react';
 import {
-  Search, ChevronLeft, Heart, Menu, Frown, PlugZap, Home, RadioTower,
+  Search, ChevronLeft, Heart, Frown, PlugZap, Home, RadioTower,
   Newspaper, Music, Clapperboard, Baby, Trophy, Tv, Layers, Star, Film,
   Briefcase, BookOpen, Play, User,
 } from 'lucide-react';
 import KurumiPlayer from '../components/player/KurumiPlayer';
 import ChannelLogo from '../components/ui/ChannelLogo';
+import { FloatingHeader, FloatingSearch, FloatingDock } from '../components/ui/FloatingNav';
+import { Button } from '../components/beui/button';
+import { Input } from '../components/beui/input';
+import { Tabs, TabsList, TabsTrigger } from '../components/beui/tabs';
+import { Skeleton } from '../components/beui/skeleton';
+import { EmptyState } from '../components/beui/empty-state';
 import { useChannelStore } from '../store/channelStore';
 import { usePlayerStore } from '../store/playerStore';
 import { loadStaticChannels } from '../lib/staticChannels';
 import { FEATURED_CHANNELS } from '../data/channels';
 import { Channel } from '../types';
 
-/* KuRuMi Live Tv shell on IPTV data.
+/* IPTV home — monochrome floating shell on the same data.
    Filters: all / BD / IN / PK / JP / cartoon / fav / cat:<genre>,
    home groups BD → IN → PK → JP → Cartoon, categories derived from data (count >= 3).
-   List is curated: only BD/IN/PK/JP + all cartoon channels, every stream live-tested. */
+   List is curated: only BD/IN/PK/JP + all cartoon channels, every stream live-tested.
+   UI: beUI primitives (Button / Input / Tabs / Skeleton / EmptyState),
+   Three.js ambient scene (App), floating sidebar on desktop, floating
+   header + iOS dock on mobile. Player logic untouched. */
 
 const PAGE_SIZE = 60;
 
@@ -58,10 +67,11 @@ export default function IPTVViewer({ initialFilter = 'all' }: { initialFilter?: 
   const [drawer, setDrawer] = useState(false);
   const [playerOpen, setPlayerOpen] = useState(false);
   const [heroIdx, setHeroIdx] = useState(0);
+  const [mobileSearch, setMobileSearch] = useState(false);
   const [notes, setNotes] = useState<{ id: number; title: string; msg: string; tone: string }[]>([]);
 
   const sentinelRef = useRef<HTMLDivElement>(null);
-  const searchRef = useRef<HTMLInputElement>(null);
+  const mobileSearchRef = useRef<HTMLInputElement>(null);
   const heroDrag = useRef<{ x0: number; dx: number; dragging: boolean }>({ x0: 0, dx: 0, dragging: false });
 
   const notify = useCallback((title: string, msg: string, tone = '') => {
@@ -88,6 +98,10 @@ export default function IPTVViewer({ initialFilter = 'all' }: { initialFilter?: 
     document.body.classList.toggle('drawer', drawer);
     return () => { document.body.classList.remove('drawer'); };
   }, [drawer]);
+
+  useEffect(() => {
+    if (mobileSearch) mobileSearchRef.current?.focus();
+  }, [mobileSearch]);
 
   const favIds = useMemo(() => new Set(favorites.map(f => f.id)), [favorites]);
 
@@ -133,14 +147,13 @@ export default function IPTVViewer({ initialFilter = 'all' }: { initialFilter?: 
       || filtered.filter(c => c.cartoon).length > page * 20
     : filtered.length > visible.length;
 
-  /* Home shows each group capped per page (KuRuMi lists every channel in
-     each group, but IPTV has 1,500+ — 20 per group per page). */
+  /* Home shows each group capped per page (the full list is 2,300+ — 20 per group per page). */
   const homeGroups = isHome ? ([
-    ['🇧🇩 Bangladesh', filtered.filter(c => c.country === 'BD')],
-    ['🇮🇳 India', filtered.filter(c => c.country === 'IN')],
-    ['🇵🇰 Pakistan', filtered.filter(c => c.country === 'PK')],
-    ['🇯🇵 Japan', filtered.filter(c => c.country === 'JP')],
-    ['🎨 Cartoon', filtered.filter(c => c.cartoon)],
+    ['Bangladesh', filtered.filter(c => c.country === 'BD')],
+    ['India', filtered.filter(c => c.country === 'IN')],
+    ['Pakistan', filtered.filter(c => c.country === 'PK')],
+    ['Japan', filtered.filter(c => c.country === 'JP')],
+    ['Cartoon', filtered.filter(c => c.cartoon)],
   ] as const).map(([label, list]) => ({ label, total: list.length, shown: list.slice(0, page * 20) })) : [];
 
   const loadMore = useCallback(() => {
@@ -176,6 +189,7 @@ export default function IPTVViewer({ initialFilter = 'all' }: { initialFilter?: 
     setFilter(f);
     setSearch('');
     setDrawer(false);
+    setMobileSearch(false);
   };
 
   const handleSelect = useCallback((ch: Channel) => {
@@ -199,22 +213,22 @@ export default function IPTVViewer({ initialFilter = 'all' }: { initialFilter?: 
 
   const menuItems = [
     { f: 'all', icon: <Home size={15} />, label: 'Home', n: counts.all },
-    { f: 'BD', icon: <RadioTower size={15} />, label: 'Bangladesh 🇧🇩', n: counts.BD },
-    { f: 'IN', icon: <RadioTower size={15} />, label: 'India 🇮🇳', n: counts.IN },
-    { f: 'PK', icon: <RadioTower size={15} />, label: 'Pakistan 🇵🇰', n: counts.PK },
-    { f: 'JP', icon: <RadioTower size={15} />, label: 'Japan 🇯🇵', n: counts.JP },
-    { f: 'cartoon', icon: <Baby size={15} />, label: 'Cartoon 🎨', n: counts.cartoon },
+    { f: 'BD', icon: <RadioTower size={15} />, label: 'Bangladesh', n: counts.BD },
+    { f: 'IN', icon: <RadioTower size={15} />, label: 'India', n: counts.IN },
+    { f: 'PK', icon: <RadioTower size={15} />, label: 'Pakistan', n: counts.PK },
+    { f: 'JP', icon: <RadioTower size={15} />, label: 'Japan', n: counts.JP },
+    { f: 'cartoon', icon: <Baby size={15} />, label: 'Cartoon', n: counts.cartoon },
     { f: 'fav', icon: <Heart size={15} />, label: 'Favorites', n: favorites.length },
   ];
 
   const chips: { f: string; label: string }[] = [
     { f: 'all', label: 'Home' },
-    { f: 'BD', label: '🇧🇩 Bangladesh' },
-    { f: 'IN', label: '🇮🇳 India' },
-    { f: 'PK', label: '🇵🇰 Pakistan' },
-    { f: 'JP', label: '🇯🇵 Japan' },
-    { f: 'cartoon', label: '🎨 Cartoon' },
-    { f: 'fav', label: '♥ Favorites' },
+    { f: 'BD', label: 'Bangladesh' },
+    { f: 'IN', label: 'India' },
+    { f: 'PK', label: 'Pakistan' },
+    { f: 'JP', label: 'Japan' },
+    { f: 'cartoon', label: 'Cartoon' },
+    { f: 'fav', label: 'Favorites' },
     ...cats.map(g => ({ f: `cat:${g.id}`, label: g.label })),
   ];
 
@@ -225,11 +239,20 @@ export default function IPTVViewer({ initialFilter = 'all' }: { initialFilter?: 
     </React.Fragment>
   );
 
-  const heroBg = ['linear-gradient(135deg,#5a1030,#2a0a1c)', 'linear-gradient(135deg,#7a0f2c,#12030a)', 'linear-gradient(135deg,#3a0a4a,#12030a)'];
+  const heroBg = [
+    'linear-gradient(135deg,#2e2e2e,#0a0a0a)',
+    'linear-gradient(135deg,#262626,#0a0a0a)',
+    'linear-gradient(135deg,#1c1c1c,#0a0a0a)',
+  ];
 
   return (
     <>
-      <div className="bgimg" />
+      <FloatingHeader onSearchClick={() => setMobileSearch(v => !v)} />
+      {mobileSearch && (
+        <FloatingSearch value={search} onChange={setSearch} inputRef={mobileSearchRef} />
+      )}
+      <FloatingDock filter={filter} onPick={pickFilter} onMenu={() => setDrawer(true)} />
+
       <div className="app">
         <div className="scrim" onClick={() => setDrawer(false)} />
 
@@ -251,23 +274,14 @@ export default function IPTVViewer({ initialFilter = 'all' }: { initialFilter?: 
             </button>
           </div>
 
-          <div
-            className="search-box"
-            onClick={() => {
-              if (collapsed && window.innerWidth > 900) {
-                setCollapsed(false);
-                setTimeout(() => searchRef.current?.focus(), 350);
-              }
-            }}
-          >
-            <Search size={15} />
-            <input
-              ref={searchRef}
+          <div className="search-wrap">
+            <Input
               type="search"
               placeholder="Search channels"
               autoComplete="off"
               value={search}
-              onChange={e => setSearch(e.target.value)}
+              onChange={setSearch}
+              leftIcon={<Search size={15} />}
             />
           </div>
 
@@ -297,9 +311,6 @@ export default function IPTVViewer({ initialFilter = 'all' }: { initialFilter?: 
 
         <main className="main">
           <div className="top">
-            <button className="menu-btn" aria-label="Menu" onClick={() => setDrawer(true)}>
-              <Menu size={16} />
-            </button>
             <div>
               <h2>{title}</h2>
               <p>{filtered.length} channel{filtered.length === 1 ? '' : 's'}</p>
@@ -307,12 +318,14 @@ export default function IPTVViewer({ initialFilter = 'all' }: { initialFilter?: 
             <div className="live-pill"><span className="dot" /><span className="t">LIVE NOW</span></div>
           </div>
 
-          <div className="chips">
-            {chips.map(c => (
-              <button key={c.f} className={`chip${filter === c.f ? ' active' : ''}`} onClick={() => pickFilter(c.f)}>
-                {c.label}
-              </button>
-            ))}
+          <div className="chipbar">
+            <Tabs value={filter} onValueChange={pickFilter} variant="pill">
+              <TabsList>
+                {chips.map(c => (
+                  <TabsTrigger key={c.f} value={c.f}>{c.label}</TabsTrigger>
+                ))}
+              </TabsList>
+            </Tabs>
           </div>
 
           <div className="scroll" id="scroll">
@@ -341,6 +354,11 @@ export default function IPTVViewer({ initialFilter = 'all' }: { initialFilter?: 
                       <div className="cap">
                         <b>{s.name}</b>
                         <span>{cap(s.category)} · {COUNTRY_LABEL[s.country || ''] || 'Live TV'}</span>
+                        <div style={{ marginTop: 12 }}>
+                          <Button variant="primary" size="sm" onClick={() => handleSelect(s)}>
+                            <Play size={14} fill="currentColor" /> Watch now
+                          </Button>
+                        </div>
                       </div>
                     </div>
                   ))}
@@ -355,17 +373,32 @@ export default function IPTVViewer({ initialFilter = 'all' }: { initialFilter?: 
 
             <div id="list">
               {loading ? (
-                <div className="loading"><div className="spin" />Loading channels…</div>
+                <div className="grid">
+                  {Array.from({ length: 12 }).map((_, i) => (
+                    <div key={i} className="card" style={{ pointerEvents: 'none' }}>
+                      <Skeleton className="h-[94px] w-full" />
+                      <div className="meta"><Skeleton lines={2} /></div>
+                    </div>
+                  ))}
+                </div>
               ) : all.length === 0 ? (
-                <div className="empty">
-                  <PlugZap size={36} />
-                  Channel list load করা যায়নি.<br />Internet check করে আবার খুলুন.
-                </div>
+                <EmptyState
+                  icon={PlugZap}
+                  title="Channel list failed to load"
+                  actionLabel="Reload"
+                  onAction={() => window.location.reload()}
+                >
+                  Check your internet and open IPTV again.
+                </EmptyState>
               ) : filtered.length === 0 ? (
-                <div className="empty">
-                  <Frown size={36} />
-                  {filter === 'fav' ? 'No favorites yet — tap the ♥ on any channel.' : 'No channels found.'}
-                </div>
+                <EmptyState
+                  icon={Frown}
+                  title={filter === 'fav' ? 'No favorites yet' : 'No channels found'}
+                  actionLabel="Browse all channels"
+                  onAction={() => pickFilter('all')}
+                >
+                  {filter === 'fav' ? 'Tap the heart on any channel to save it here.' : 'Try a different search or section.'}
+                </EmptyState>
               ) : isHome ? (
                 <>
                   {homeGroups.map(g => group(g.label, g.shown, g.total))}

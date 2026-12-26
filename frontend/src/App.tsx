@@ -5,15 +5,17 @@ import { usePlayerStore } from './store/playerStore';
 import { useChannelStore } from './store/channelStore';
 import { FEATURED_CHANNELS } from './data/channels';
 import MiniPlayer from './components/player/MiniPlayer';
+import Scene from './three/Scene';
+import { Loader } from './components/beui/loader';
 
 const IPTVViewer = lazy(() => import('./pages/IPTVViewer'));
 const Favorites  = lazy(() => import('./pages/Favorites'));
 
 function PageLoader() {
   return (
-    <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', minHeight: '100vh', background: '#12030a' }}>
-      <div style={{ width: 34, height: 34, borderRadius: '50%', border: '2.5px solid rgba(255,255,255,0.08)', borderTop: '2.5px solid #fff', animation: 'spin 0.8s linear infinite' }} />
-      <style>{`@keyframes spin{to{transform:rotate(360deg)}}`}</style>
+    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 16, minHeight: '100vh', background: '#0a0a0a', color: '#fff' }}>
+      <Loader variant="spinner" size={36} />
+      <span style={{ fontSize: '.85rem', color: 'rgba(255,255,255,.6)' }}>Loading IPTV…</span>
     </div>
   );
 }
@@ -43,6 +45,8 @@ export default function App() {
 
   return (
     <>
+      <div className="bgimg" />
+      <Scene className="scene-bg" />
       <Suspense fallback={<PageLoader />}>
         <Routes location={location} key={location.pathname}>
           <Route path="/"          element={<IPTVViewer />} />

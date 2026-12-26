@@ -101,6 +101,7 @@ export default function MiniPlayer({ channel, onNext }: Props) {
   return (
     <div
       ref={boxRef}
+      className="miniplayer-shell"
       style={{
         position: 'fixed',
         left: pos.x,
@@ -108,9 +109,9 @@ export default function MiniPlayer({ channel, onNext }: Props) {
         width,
         height,
         zIndex: 200,
-        borderRadius: 14,
+        borderRadius: 18,
         overflow: 'hidden',
-        boxShadow: '0 20px 50px rgba(0,0,0,0.55)',
+        boxShadow: '0 24px 60px rgba(0,0,0,0.65)',
         cursor: 'grab',
         touchAction: 'none',
       }}
