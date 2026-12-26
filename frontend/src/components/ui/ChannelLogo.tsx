@@ -1,10 +1,11 @@
 import React, { useState } from 'react';
 import { Channel } from '../../types';
 
-/* KuRuMi logo fallback: channel logo -> site favicon -> gradient initials */
+/* Monochrome initials fallback: dark grey gradients, white letters.
+   Real channel logos (img) keep their own brand colours. */
 const GRAD = [
-  '#ff6a88,#ff99ac', '#e0244a,#ff7a45', '#00b4db,#0083b0', '#f7971e,#ffd200',
-  '#11998e,#38ef7d', '#ee0979,#ff6a00', '#4776e6,#8e54e9', '#fc4a1a,#f7b733',
+  '#262626,#525252', '#171717,#404040', '#333333,#737373', '#0a0a0a,#404040',
+  '#404040,#737373', '#1f1f1f,#525252', '#2e2e2e,#666666', '#111111,#333333',
 ];
 
 function initials(name: string) {
