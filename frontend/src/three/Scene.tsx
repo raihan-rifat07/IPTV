@@ -1,7 +1,8 @@
-// Three.js ambient scene for the IPTV home screen.
-// A slow particle field + floating wireframe polyhedra + a rotating
-// icosahedron emblem, with mouse parallax. Plain three.js (no fiber),
-// mounted in a React effect, DPR-capped, respects prefers-reduced-motion.
+// Three.js ambient scene for the IPTV home screen — NO particles.
+// A rotating wireframe emblem, floating wireframe polyhedra, mouse
+// parallax — and the scene reacts to scrolling inside the .scroll
+// container: the camera rises and the emblem spins as the list scrolls.
+// Plain three.js (no fiber), DPR-capped, respects prefers-reduced-motion.
 // No WebGL (headless browser, old device, GPU disabled) — fails soft:
 // the app keeps working on the CSS gradient background.
 import { useEffect, useRef, useState } from "react";
@@ -11,9 +12,10 @@ const ACCENT = 0xe50914; // live red — the only colour in the monochrome scene
 const WHITE = 0xffffff;
 const DARK = 0x1a1a1a;
 
-export default function Scene({ className = "", density = 1 }: { className?: string; density?: number }) {
+export default function Scene({ className = "" }: { className?: string }) {
   const mountRef = useRef<HTMLDivElement>(null);
   const mouseRef = useRef({ x: 0, y: 0 });
+  const scrollRef = useRef(0);
   const [failed, setFailed] = useState(false);
 
   useEffect(() => {
@@ -41,36 +43,6 @@ export default function Scene({ className = "", density = 1 }: { className?: str
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.75));
     renderer.setClearColor(0x000000, 0);
     mount.appendChild(renderer.domElement);
-
-    // --- Particle field ---
-    const count = Math.floor(900 * density);
-    const pos = new Float32Array(count * 3);
-    const col = new Float32Array(count * 3);
-    const cAccent = new THREE.Color(ACCENT);
-    const cWhite = new THREE.Color(WHITE);
-    for (let i = 0; i < count; i++) {
-      pos[i * 3] = (Math.random() - 0.5) * 26;
-      pos[i * 3 + 1] = (Math.random() - 0.5) * 16;
-      pos[i * 3 + 2] = (Math.random() - 0.5) * 12 - 2;
-      const c = Math.random() < 0.28 ? cAccent : cWhite;
-      const dim = 0.2 + Math.random() * 0.55;
-      col[i * 3] = c.r * dim;
-      col[i * 3 + 1] = c.g * dim;
-      col[i * 3 + 2] = c.b * dim;
-    }
-    const pGeo = new THREE.BufferGeometry();
-    pGeo.setAttribute("position", new THREE.BufferAttribute(pos, 3));
-    pGeo.setAttribute("color", new THREE.BufferAttribute(col, 3));
-    const pMat = new THREE.PointsMaterial({
-      size: 0.08,
-      vertexColors: true,
-      transparent: true,
-      opacity: 0.95,
-      sizeAttenuation: true,
-      depthWrite: false,
-    });
-    const particles = new THREE.Points(pGeo, pMat);
-    scene.add(particles);
 
     // --- Central emblem: wireframe icosahedron + inner solid core ---
     const emblem = new THREE.Group();
@@ -102,8 +74,9 @@ export default function Scene({ className = "", density = 1 }: { className?: str
         transparent: true,
         opacity: 0.3,
       });
+      const side = Math.random() < 0.5 ? -1 : 1;
       const m = new THREE.Mesh(floaterGeo[i % floaterGeo.length], mat);
-      m.position.set((Math.random() - 0.5) * 14, (Math.random() - 0.5) * 7, -2 - Math.random() * 4);
+      m.position.set(side * (4.5 + Math.random() * 3.5), (Math.random() - 0.5) * 7, -2 - Math.random() * 4);
       m.userData = { rs: 0.15 + Math.random() * 0.4, bob: Math.random() * Math.PI * 2, bobSpeed: 0.25 + Math.random() * 0.4 };
       floaters.push(m);
       scene.add(m);
@@ -137,6 +110,18 @@ export default function Scene({ className = "", density = 1 }: { className?: str
     };
     window.addEventListener("pointermove", onMouse, { passive: true });
 
+    // --- Scroll progress: the list scrolls inside #scroll, not the window ---
+    const scroller = document.getElementById("scroll");
+    const onScroll = () => {
+      const el = scroller as HTMLElement | null;
+      scrollRef.current = el
+        ? Math.min(el.scrollTop / Math.max(el.clientHeight, 1), 2)
+        : Math.min(window.scrollY / Math.max(window.innerHeight, 1), 2);
+    };
+    onScroll();
+    if (scroller) scroller.addEventListener("scroll", onScroll, { passive: true });
+    else window.addEventListener("scroll", onScroll, { passive: true });
+
     // --- Loop ---
     let raf = 0;
     const clock = new THREE.Clock();
@@ -144,23 +129,25 @@ export default function Scene({ className = "", density = 1 }: { className?: str
       raf = requestAnimationFrame(tick);
       const t = clock.getElapsedTime();
       const m = mouseRef.current;
+      const s = reduced ? 0 : scrollRef.current;
       if (!reduced) {
-        particles.rotation.y = t * 0.018;
-        particles.rotation.x = Math.sin(t * 0.05) * 0.05;
-        ico.rotation.y = t * 0.22;
+        ico.rotation.y = t * 0.22 + s * 1.6;
         ico.rotation.x = t * 0.13;
         core.rotation.y = -t * 0.16;
         core.rotation.z = t * 0.1;
-        ring.rotation.z = t * 0.08;
+        ring.rotation.z = t * 0.08 + s * 0.8;
         emblem.position.y = 0.4 + Math.sin(t * 0.5) * 0.18;
+        emblem.position.x = 3.4 - s * 1.2;
+        emblem.rotation.y = s * 0.9;
         for (const f of floaters) {
-          f.rotation.x += (f.userData.rs as number) * 0.012;
-          f.rotation.y += (f.userData.rs as number) * 0.016;
+          const boost = 1 + s * 0.8;
+          f.rotation.x += (f.userData.rs as number) * 0.012 * boost;
+          f.rotation.y += (f.userData.rs as number) * 0.016 * boost;
           f.position.y += Math.sin(t * (f.userData.bobSpeed as number) + (f.userData.bob as number)) * 0.0016;
         }
       }
       camera.position.x += (m.x * 0.55 - camera.position.x) * 0.04;
-      camera.position.y += (m.y * 0.35 - camera.position.y) * 0.04;
+      camera.position.y += (m.y * 0.35 + s * 1.1 - camera.position.y) * 0.05;
       camera.lookAt(0, 0, 0);
       renderer.render(scene, camera);
     };
@@ -170,9 +157,9 @@ export default function Scene({ className = "", density = 1 }: { className?: str
       cancelAnimationFrame(raf);
       ro.disconnect();
       window.removeEventListener("pointermove", onMouse);
+      if (scroller) scroller.removeEventListener("scroll", onScroll);
+      else window.removeEventListener("scroll", onScroll);
       renderer.dispose();
-      pGeo.dispose();
-      pMat.dispose();
       icoGeo.dispose();
       icoMat.dispose();
       coreGeo.dispose();
@@ -182,7 +169,7 @@ export default function Scene({ className = "", density = 1 }: { className?: str
       for (const g of floaterGeo) g.dispose();
       if (renderer.domElement.parentNode === mount) mount.removeChild(renderer.domElement);
     };
-  }, [density]);
+  }, []);
 
   return failed ? null : <div ref={mountRef} className={className} aria-hidden="true" />;
 }

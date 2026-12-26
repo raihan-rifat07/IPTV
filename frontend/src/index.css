@@ -432,3 +432,10 @@ body.sheet-open .float-header, body.sheet-open .float-dock, body.sheet-open .flo
 @keyframes playerIn { from { transform: translateY(100%); } to { transform: none; } }
 @keyframes noteIn { from { transform: translateY(-140%) scale(.86); opacity: 0; } to { transform: translateY(0) scale(1); opacity: 1; } }
 @keyframes livePulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.4; transform: scale(0.65); } }
+
+/* scroll-reveal: sections fade + slide up as they enter the viewport */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.22,.61,.36,1)}
+.reveal.visible{opacity:1;transform:none}
+@media (prefers-reduced-motion: reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+}

@@ -12,6 +12,7 @@ import { Input } from '../components/beui/input';
 import { Tabs, TabsList, TabsTrigger } from '../components/beui/tabs';
 import { Skeleton } from '../components/beui/skeleton';
 import { EmptyState } from '../components/beui/empty-state';
+import Reveal from '../components/ui/Reveal';
 import { useChannelStore } from '../store/channelStore';
 import { usePlayerStore } from '../store/playerStore';
 import { loadStaticChannels } from '../lib/staticChannels';
@@ -233,10 +234,10 @@ export default function IPTVViewer({ initialFilter = 'all' }: { initialFilter?: 
   ];
 
   const group = (label: string, shown: Channel[], total: number) => shown.length > 0 && (
-    <React.Fragment key={label}>
+    <Reveal key={label}>
       <div className="sec">{label} <small>{total}</small></div>
       <div className="grid">{shown.map((c, k) => <ChannelCard key={c.id} channel={c} k={k} onSelect={handleSelect} onFav={handleFav} isFav={isFavorite(c.id)} />)}</div>
-    </React.Fragment>
+    </Reveal>
   );
 
   const heroBg = [
@@ -330,6 +331,7 @@ export default function IPTVViewer({ initialFilter = 'all' }: { initialFilter?: 
 
           <div className="scroll" id="scroll">
             {isHome && !loading && heroSlides.length > 0 && (
+              <Reveal>
               <div
                 className="hero"
                 onPointerDown={e => { heroDrag.current = { x0: e.clientX, dx: 0, dragging: true }; }}
@@ -369,6 +371,7 @@ export default function IPTVViewer({ initialFilter = 'all' }: { initialFilter?: 
                   ))}
                 </div>
               </div>
+              </Reveal>
             )}
 
             <div id="list">
@@ -414,10 +417,12 @@ export default function IPTVViewer({ initialFilter = 'all' }: { initialFilter?: 
             </div>
 
             {isHome && !loading && (
+              <Reveal>
               <div className="foot">
                 Only publicly available stream links are shown here.
                 <br />© {new Date().getFullYear()} IPTV
               </div>
+              </Reveal>
             )}
           </div>
         </main>
